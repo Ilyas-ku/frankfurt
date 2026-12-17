@@ -1,0 +1,841 @@
+stt_id,stt,addr,lon,lat,lageklasse
+44,Harheim,Korffstraße 9,8.692285,50.183367,1
+47,Frankfurter Berg,Lupinenweg 7,8.67762,50.166522,1
+44,Harheim,Eckstraße 11,8.692637,50.179795,1
+44,Harheim,Eckstraße 39,8.693525,50.179353,1
+44,Harheim,Eckstraße 51,8.693091,50.179326,1
+37,Nied,Dürkheimer Straße 3c,8.571353,50.097636,1
+44,Harheim,Eckstraße 63,8.692855,50.179152,1
+44,Harheim,Im Kalk 17,8.692634,50.179347,1
+10,Gutleutviertel,Gutleutstraße 287,8.651188,50.09735,3
+2,Innenstadt,Lange Straße 4-6,8.693024,50.109832,5
+21,Hausen,Bachmannstraße 5,8.62594,50.131756,2
+13,Sachsenhausen-Nord,David-Stempel-Straße 8,8.688691,50.101526,8
+19,Griesheim,Am Brennhaus 37,8.610508,50.09405,1
+25,Niederursel,Rudolf-Hilferding-Straße 4,8.621932,50.156436,1
+6,Nordend-West,Eckenheimer Landstraße 156,8.684488,50.129569,8
+45,Nieder-Eschbach,Ben-Gurion-Ring 98,8.662686,50.187711,1
+8,Ostend,Röderbergweg 122,8.711572,50.115706,6
+13,Sachsenhausen-Nord,Stresemannallee 8,8.668658,50.098844,7
+13,Sachsenhausen-Nord,Gartenstraße 135,8.668391,50.098942,7
+46,Bergen-Enkheim,Im Rosenträger 20,8.742981,50.154484,3
+38,Sindlingen,Farbenstraße 46,8.516355,50.080018,1
+4,Westend-Süd,Wiesenau 39,8.662092,50.121548,10
+17,Niederrad,Sandhofstraße 16,8.658792,50.092007,4
+19,Griesheim,Kiefernstraße 26,8.607407,50.099183,1
+11,Gallus,Altenhainer Straße 10,8.63207,50.106751,5
+6,Nordend-West,Humserstraße 29,8.673051,50.13481,4
+29,Eckenheim,Taufsteinweg 22,8.686318,50.151361,1
+29,Eckenheim,Taufsteinweg 18,8.686126,50.151327,1
+29,Eckenheim,Taufsteinweg 14,8.685934,50.151289,1
+2,Innenstadt,Zeil 1a,8.694596,50.115312,
+40,Unterliederbach,Franz-Henle-Straße 1,8.536835,50.103124,1
+11,Gallus,Steuernagelstraße 54,8.62503,50.096597,2
+30,Preungesheim,Jaspertstraße 32,8.695522,50.153581,1
+22,Praunheim,Ludwig-Landmann-Straße 86a,8.609383,50.141731,3
+36,Höchst,Palleskestraße 27,8.553536,50.105367,1
+24,Heddernheim,Ernst-Kahn-Straße 27,8.636958,50.154913,2
+44,Harheim,Am Römerbrunnen 4,8.698764,50.187087,2
+8,Ostend,Sonnemannstraße 10b,8.69846,50.109638,5
+11,Gallus,Koblenzer Straße 37,8.645861,50.106163,5
+5,Westend-Nord,Am Grünhof 5,8.669998,50.135729,3
+5,Westend-Nord,Am Grünhof 7,8.669704,50.135718,3
+17,Niederrad,Paul-Gerhardt-Ring 30,8.641395,50.078681,2
+28,Eschersheim,Maybachstraße 19,8.654934,50.159364,3
+2,Innenstadt,Zeil 81,8.68319,50.114281,1
+2,Innenstadt,Holzgraben 12,8.681939,50.11379,1
+5,Westend-Nord,Freseniusstraße 13,8.664779,50.132784,4
+22,Praunheim,Schönberger Weg 18a,8.613964,50.150231,1
+31,Bonames,Unterer Kalbacher Weg 55,8.657502,50.18231,1
+21,Hausen,Peter-Zenger-Straße 10,8.626094,50.1306,2
+14,Sachsenhausen-Süd,Mörfelder Landstraße 19,8.689616,50.09972,6
+14,Sachsenhausen-Süd,Grethenweg 5,8.689547,50.099524,6
+33,Riederwald,Raiffeisenstraße 96,8.738305,50.129202,1
+7,Nordend-Ost,Hallgartenstraße 3,8.700856,50.131164,5
+7,Nordend-Ost,Hallgartenstraße 11,8.700294,50.130911,5
+44,Harheim,Im Niederfeld 17,8.6857,50.182524,1
+12,Bockenheim,Hedwig-Dransfeld-Straße 11,8.644409,50.128136,6
+37,Nied,Mumm-von-Schwarzenstein-Straße 80,8.583062,50.103494,1
+46,Bergen-Enkheim,Triebstraße 33c,8.754968,50.146386,2
+39,Zeilsheim,Erfurter Weg 25,8.499386,50.095448,1
+26,Ginnheim,Felix-Dahn-Straße 9,8.657293,50.146374,4
+12,Bockenheim,Friedrich-Naumann-Straße 35,8.630909,50.112048,3
+19,Griesheim,Auerhahnstraße 55,8.588688,50.100708,1
+11,Gallus,Sindlinger Straße 12,8.636908,50.105112,5
+32,Berkersheim,Berkersheimer Bahnstraße 35c,8.698257,50.176121,1
+33,Riederwald,Roscherstraße 10,8.730949,50.128262,1
+40,Unterliederbach,Euckenstraße 17,8.540958,50.111238,1
+22,Praunheim,Kolbenbergstraße 4,8.621747,50.148738,1
+31,Bonames,Friedrich-Stampfer-Straße 9,8.662662,50.186057,1
+36,Höchst,Alois-Brisbois-Weg 34,8.552221,50.113587,1
+32,Berkersheim,Ribisweg 7,8.687671,50.167062,1
+33,Riederwald,Rodbertusstraße 12,8.729176,50.128316,1
+30,Preungesheim,An der Wolfsweide 106,8.695432,50.147793,2
+30,Preungesheim,An der Wolfsweide 104,8.695445,50.14774,2
+38,Sindlingen,Hermann-Brill-Straße 27,8.511877,50.080691,1
+21,Hausen,Im Waldfeld 12,8.622902,50.13648,3
+42,Nieder-Erlenbach,Im Feldchen 23,8.708979,50.204552,1
+25,Niederursel,Hammarskjöldring 57,8.627883,50.161095,2
+37,Nied,Sauerstraße 38,8.570063,50.100308,1
+37,Nied,Lotzstraße 35,8.570464,50.100519,1
+36,Höchst,Nach dem Brand 4,8.54783,50.09977,
+9,Bornheim,Pestalozziplatz 7,8.712536,50.126518,5
+9,Bornheim,Pestalozziplatz 9,8.712521,50.126836,5
+32,Berkersheim,Am Dachsberg 55,8.694762,50.167594,1
+18,Schwanheim,Libellenweg 81,8.607837,50.084138,1
+13,Sachsenhausen-Nord,Tiroler Straße 81,8.675159,50.093969,4
+14,Sachsenhausen-Süd,Mailänder Straße 9,8.689971,50.091031,5
+6,Nordend-West,Mittelweg 15,8.684082,50.121087,8
+22,Praunheim,Praunheimer Landstraße 229,8.62393,50.147484,2
+22,Praunheim,Damaschkeanger 143,8.61477,50.145978,2
+22,Praunheim,Damaschkeanger 127,8.615135,50.146261,2
+22,Praunheim,Damaschkeanger 97,8.615935,50.146699,2
+46,Bergen-Enkheim,Florianweg 8,8.751605,50.148805,4
+17,Niederrad,Goldammerstraße 46,8.646728,50.08156,4
+31,Bonames,Rauschenbachstraße 16,8.662909,50.184027,1
+11,Gallus,Ackermannstraße 14,8.627699,50.097685,3
+26,Ginnheim,Am Weimarfloß 15,8.651166,50.146235,1
+45,Nieder-Eschbach,Alt-Niedereschbach 22,8.673877,50.201613,1
+6,Nordend-West,Friedberger Landstraße 287c,8.696044,50.137624,4
+45,Nieder-Eschbach,Ludwig-Quidde-Straße 8,8.665106,50.200631,1
+45,Nieder-Eschbach,Ludwig-Quidde-Straße 18,8.665338,50.200177,1
+8,Ostend,Wittelsbacherallee 17,8.701194,50.118138,7
+42,Nieder-Erlenbach,An den Bergen 23,8.714895,50.204775,1
+17,Niederrad,Komturstraße 4,8.651569,50.090005,1
+38,Sindlingen,Westenbergerstraße 14a,8.5154,50.080411,1
+38,Sindlingen,Westenbergerstraße 14,8.515482,50.080219,1
+40,Unterliederbach,Schneeballstraße 20,8.527803,50.10561,1
+5,Westend-Nord,Wolfsgangstraße 85,8.672897,50.123701,9
+21,Hausen,Peter-Zenger-Straße 7,8.626379,50.129759,2
+12,Bockenheim,Ginnheimer Straße 18a,8.639535,50.126108,6
+12,Bockenheim,Konrad-Broßwitz-Straße 35,8.640784,50.126401,6
+6,Nordend-West,Kreutzerstraße 10,8.691091,50.130915,6
+6,Nordend-West,Kreutzerstraße 16,8.691023,50.131309,6
+46,Bergen-Enkheim,Speierlingweg 26a,8.760483,50.15262,2
+46,Bergen-Enkheim,Fritz-Schubert-Ring 16,8.764303,50.153038,1
+43,Kalbach-Riedberg,Stiftung-Waisenhaus-Weg 28,8.627117,50.18167,1
+25,Niederursel,Hammarskjöldring 53,8.628325,50.161163,1
+30,Preungesheim,Simon-Ochs-Straße 12,8.69512,50.145141,3
+26,Ginnheim,Chamissostraße 3,8.660466,50.14755,3
+42,Nieder-Erlenbach,Lochmühlstraße 17,8.706973,50.203065,1
+9,Bornheim,Wittelsbacherallee 179,8.715019,50.125977,5
+16,Oberrad,Hansenweg 67,8.719229,50.095982,1
+12,Bockenheim,Gebrüder-Wright-Straße 4,8.625504,50.112663,4
+7,Nordend-Ost,Julius-Heyman-Straße 3-5,8.694682,50.117632,7
+28,Eschersheim,Anne-Frank-Straße 18,8.662604,50.160249,1
+28,Eschersheim,Landgraf-Philipp-Straße 46,8.65972,50.15035,3
+40,Unterliederbach,Hortensienring 1d,8.528415,50.104078,1
+31,Bonames,Ludwig-Ruppel-Straße 51,8.658864,50.180956,1
+31,Bonames,Ludwig-Ruppel-Straße 47,8.658824,50.181048,1
+9,Bornheim,Kohlbrandstraße 4,8.716972,50.133582,2
+7,Nordend-Ost,Gabelsbergerstraße 2,8.698631,50.126492,5
+14,Sachsenhausen-Süd,Großer Hasenpfad 100,8.685774,50.093192,6
+6,Nordend-West,Finkenhofstraße 33,8.676935,50.120533,8
+16,Oberrad,De-Neufville-Straße 16,8.725139,50.099127,1
+24,Heddernheim,Ernst-Kahn-Straße 47,8.63504,50.154585,1
+41,Sossenheim,Siegener Straße 63,8.564076,50.124332,1
+8,Ostend,Hanauer Landstraße 132,8.712589,50.111283,1
+40,Unterliederbach,Heugasse 1,8.531447,50.110374,1
+9,Bornheim,Rendeler Straße 20,8.709106,50.129774,5
+18,Schwanheim,Henriette-Fürth-Straße 2,8.593572,50.085848,1
+47,Frankfurter Berg,Holunderweg 4,8.678374,50.166257,1
+31,Bonames,Friedrich-Stampfer-Straße 6,8.663733,50.186392,1
+31,Bonames,Friedrich-Stampfer-Straße 8,8.664082,50.186458,1
+20,Rödelheim,Hausener Weg 34,8.61691,50.129481,3
+8,Ostend,Röderbergweg 225,8.71658,50.120091,6
+19,Griesheim,Wildentenstraße 4,8.593534,50.100866,1
+40,Unterliederbach,Liederbacher Straße 133a,8.530079,50.110992,1
+35,Fechenheim,Adam-Opel-Straße 24,8.758541,50.12462,1
+27,Dornbusch,Eduard-Rüppell-Straße 12,8.67323,50.137312,5
+19,Griesheim,Hafnerstraße 3,8.605576,50.090386,1
+47,Frankfurter Berg,Sonnentaustraße 6,8.68406,50.164628,1
+18,Schwanheim,Zum Heidebuckel 25,8.601712,50.078095,1
+44,Harheim,In den Aspen 1,8.698156,50.187196,2
+29,Eckenheim,Eckernförder Straße 49,8.678193,50.143157,3
+36,Höchst,Kurmainzer Straße 42,8.552311,50.107606,1
+33,Riederwald,Am Erlenbruch 102,8.734488,50.130897,1
+26,Ginnheim,Kurhessenstraße 156,8.653983,50.145128,4
+22,Praunheim,Steinbacher Hohl 118,8.609892,50.153357,1
+20,Rödelheim,Arnoldshainer Straße 16a,8.607647,50.127192,2
+28,Eschersheim,Im Uhrig 52,8.654958,50.165091,1
+38,Sindlingen,Okrifteler Straße 50,8.517394,50.075888,1
+30,Preungesheim,An der Wolfsweide 118,8.695028,50.147558,2
+30,Preungesheim,An der Wolfsweide 134,8.694904,50.147981,2
+13,Sachsenhausen-Nord,Offenbacher Landstraße 21a,8.693077,50.101465,3
+34,Seckbach,Wilhelmshöher Straße 94,8.724928,50.141391,1
+6,Nordend-West,Zeißelstraße 23,8.689096,50.123948,8
+32,Berkersheim,Am Dachsberg 71,8.694169,50.166628,1
+12,Bockenheim,Falkstraße 70,8.645694,50.1248,7
+12,Bockenheim,Basaltstraße 56,8.644701,50.125942,7
+12,Bockenheim,Sophienstraße 85,8.645479,50.125617,7
+5,Westend-Nord,Platenstraße 5,8.666326,50.13598,4
+31,Bonames,Ben-Gurion-Ring 106,8.660822,50.187777,1
+10,Gutleutviertel,Hafenstraße 2,8.661188,50.100187,8
+10,Gutleutviertel,Speicherstraße 13,8.661402,50.100582,8
+10,Gutleutviertel,Bachforellenweg 14,8.661562,50.100333,8
+10,Gutleutviertel,Bachforellenweg 10,8.66232,50.100633,8
+26,Ginnheim,Guaitastraße 27,8.643333,50.140008,2
+20,Rödelheim,Breitlacherstraße 16,8.60775,50.120492,1
+30,Preungesheim,Am Borsdorfer 58,8.702626,50.156305,3
+11,Gallus,Frankenallee 162,8.631346,50.103784,4
+21,Hausen,Langweidenstraße 23,8.630011,50.132952,2
+7,Nordend-Ost,Musikantenweg 5,8.694965,50.118619,8
+26,Ginnheim,Ginnheimer Landstraße 169a,8.646892,50.141363,3
+29,Eckenheim,Büdinger Straße 3a,8.683578,50.151704,2
+22,Praunheim,Am Ebelfeld 1a,8.619893,50.147969,1
+15,Flughafen,Amelia-Mary-Earhart-Straße 8,8.594802,50.055261,
+17,Niederrad,Goldsteinstraße 37,8.644136,50.085028,3
+32,Berkersheim,Am Schieferstein 18,8.690792,50.164714,1
+9,Bornheim,Im Prüfling 44,8.707966,50.129861,5
+9,Bornheim,Im Prüfling 52,8.708394,50.130213,5
+9,Bornheim,Falltorstraße 12,8.714979,50.128795,5
+9,Bornheim,Falltorstraße 22,8.714355,50.129485,1
+33,Riederwald,Raiffeisenstraße 36,8.731005,50.127715,2
+30,Preungesheim,Festeburgring 6,8.692638,50.147638,1
+30,Preungesheim,Festeburgring 2,8.692249,50.147591,2
+16,Oberrad,Offenbacher Landstraße 553a,8.741815,50.101145,1
+27,Dornbusch,Mechtildstraße 27,8.672195,50.137743,5
+4,Westend-Süd,Westendstraße 80,8.657014,50.115684,10
+4,Westend-Süd,Westendstraße 82,8.656784,50.115619,10
+31,Bonames,Massenheimer Straße 22,8.667187,50.185466,1
+10,Gutleutviertel,Wilhelm-Leuschner-Straße 68,8.666757,50.104153,5
+10,Gutleutviertel,Wilhelm-Leuschner-Straße 74,8.666326,50.103905,5
+9,Bornheim,Petterweilstraße 40,8.703584,50.126312,5
+44,Harheim,Hochfeldstraße 31,8.694832,50.187034,1
+32,Berkersheim,Im Steinbügel 13,8.69249,50.168225,1
+25,Niederursel,Gerhart-Hauptmann-Ring 340,8.618704,50.158708,1
+27,Dornbusch,Carl-Goerdeler-Straße 92,8.671552,50.141862,4
+31,Bonames,Ben-Gurion-Ring 152,8.660625,50.185277,1
+10,Gutleutviertel,Wiesenhüttenstraße 1,8.668044,50.103462,5
+38,Sindlingen,Sindlinger Bahnstraße 53,8.515661,50.083184,1
+44,Harheim,Am Entenpfad 3a,8.691134,50.185083,1
+11,Gallus,Wörsdorfer Straße 22,8.626872,50.106181,2
+18,Schwanheim,Straßburger Straße 7,8.607778,50.078373,1
+30,Preungesheim,Kreuzstraße 8,8.690598,50.152973,2
+31,Bonames,Am Burghof 29,8.66153,50.180952,1
+4,Westend-Süd,Zimmerweg 16,8.66555,50.112883,10
+4,Westend-Süd,Zimmerweg 10,8.665904,50.11255,10
+4,Westend-Süd,Zimmerweg 12,8.665882,50.112648,10
+43,Kalbach-Riedberg,Talstraße 12,8.638612,50.188419,1
+45,Nieder-Eschbach,Albert-Schweitzer-Straße 70,8.668286,50.200587,1
+45,Nieder-Eschbach,Albert-Schweitzer-Straße 78,8.667926,50.200577,1
+11,Gallus,Kölner Straße 78,8.645181,50.107601,5
+35,Fechenheim,Konstanzer Straße 90,8.767094,50.119101,1
+46,Bergen-Enkheim,Rumpenheimer Straße 20,8.757726,50.143486,1
+5,Westend-Nord,Stralsunder Straße 6a,8.669493,50.130229,5
+9,Bornheim,Heidestraße 86,8.703891,50.125568,5
+9,Bornheim,Berger Straße 155,8.704781,50.124771,5
+9,Bornheim,Buchwaldstraße 53,8.718039,50.1307,5
+36,Höchst,Emmerich-Josef-Straße 44,8.54561,50.100446,1
+42,Nieder-Erlenbach,Kurmarkstraße 20,8.702416,50.205191,2
+45,Nieder-Eschbach,Alte Hofgasse 3,8.673846,50.200662,1
+21,Hausen,Pfannmüllerstraße 38,8.62372,50.1301,1
+21,Hausen,Pfannmüllerstraße 50,8.623978,50.130011,1
+5,Westend-Nord,Wolfsgangstraße 113,8.670445,50.12346,9
+5,Westend-Nord,Wolfsgangstraße 115,8.670298,50.123448,9
+5,Westend-Nord,Reuterweg 104,8.670163,50.123412,8
+5,Westend-Nord,Böhmerstraße 44,8.670443,50.122927,10
+5,Westend-Nord,Böhmerstraße 42,8.670582,50.122944,10
+16,Oberrad,Offenbacher Landstraße 561a,8.742987,50.101888,1
+25,Niederursel,Gerhart-Hauptmann-Ring 48,8.614776,50.16668,1
+2,Innenstadt,Schöne Aussicht 2,8.693093,50.109447,6
+34,Seckbach,Wilhelmshöher Straße 188,8.729928,50.146333,1
+31,Bonames,Fleckenbühlstraße 22,8.660407,50.1819,1
+31,Bonames,Mühlackerstraße 5,8.659207,50.182715,1
+26,Ginnheim,Füllerstraße 81,8.649221,50.142501,2
+29,Eckenheim,Eckernförder Straße 2,8.679007,50.141991,3
+32,Berkersheim,Am Herrenhof 44,8.695892,50.171406,1
+26,Ginnheim,Paquetstraße 43,8.656727,50.143675,2
+39,Zeilsheim,Meininger Weg 4,8.49569,50.096732,1
+13,Sachsenhausen-Nord,Schifferstraße 66,8.684466,50.105284,8
+13,Sachsenhausen-Nord,Schweizer Straße 55,8.681251,50.10144,7
+5,Westend-Nord,Fürstenbergerstraße 231,8.666719,50.123667,10
+43,Kalbach-Riedberg,Monetweg 9,8.645618,50.178435,2
+38,Sindlingen,Farbenstraße 74,8.513249,50.0782,1
+6,Nordend-West,Eckenheimer Landstraße 53,8.686114,50.123445,8
+44,Harheim,Philipp-Schnell-Straße 5a,8.688572,50.18417,1
+3,Bahnhofsviertel,Niddastraße 5,8.6691,50.111132,9
+41,Sossenheim,Siegener Straße 47,8.565515,50.123881,
+39,Zeilsheim,Frankenthaler Weg 10,8.499519,50.096412,1
+39,Zeilsheim,Frankenthaler Weg 8,8.499611,50.096465,1
+28,Eschersheim,Landgraf-Wilhelm-Straße 14,8.661881,50.151082,5
+39,Zeilsheim,Bernburger Weg 9,8.501459,50.094665,1
+44,Harheim,Haintalstraße 36,8.687807,50.184331,1
+22,Praunheim,Heilmannstraße 33,8.62481,50.156147,1
+32,Berkersheim,Auf der Kuhr 32,8.693065,50.169192,1
+8,Ostend,Röderbergweg 28,8.704017,50.11395,5
+45,Nieder-Eschbach,Heinrich-Berbalk-Straße 11,8.667703,50.189151,1
+45,Nieder-Eschbach,Heinrich-Berbalk-Straße 1,8.667843,50.188952,1
+41,Sossenheim,Otto-Brenner-Straße 1,8.572918,50.123738,1
+37,Nied,Taunusblick 13,8.58295,50.10949,1
+13,Sachsenhausen-Nord,Passavantstraße 1,8.675764,50.100131,7
+35,Fechenheim,Alt-Fechenheim 96,8.769539,50.123698,1
+40,Unterliederbach,Geißspitzweg 5,8.529091,50.112093,1
+3,Bahnhofsviertel,Weserstraße 41,8.668102,50.109865,5
+3,Bahnhofsviertel,Elbestraße 46,8.666979,50.109732,5
+3,Bahnhofsviertel,Niddastraße 35,8.666383,50.110253,5
+30,Preungesheim,Am Lausberg 2,8.692833,50.158175,1
+24,Heddernheim,Georg-Wolff-Straße 12,8.644216,50.161269,2
+19,Griesheim,Auf der Beun 13a,8.6044,50.092799,1
+39,Zeilsheim,Rabenkopfweg 32,8.510929,50.098628,1
+45,Nieder-Eschbach,Albert-Schweitzer-Straße 59,8.66867,50.201259,1
+19,Griesheim,Ahornstraße 23,8.603461,50.097581,1
+24,Heddernheim,Herborner Straße 62,8.648239,50.156287,2
+14,Sachsenhausen-Süd,Wilhelm-Beer-Weg 123,8.705705,50.087127,1
+18,Schwanheim,Martinskirchstraße 69a,8.582793,50.086889,1
+19,Griesheim,Elsterstraße 6,8.595978,50.102255,1
+20,Rödelheim,Schenckstraße 37,8.617003,50.128772,3
+20,Rödelheim,Schenckstraße 39,8.617055,50.128816,3
+20,Rödelheim,Schenckstraße 43,8.61716,50.128906,3
+25,Niederursel,Niederurseler Landstraße 83,8.630088,50.164423,2
+4,Westend-Süd,Oberlindau 62,8.668842,50.120357,10
+4,Westend-Süd,Telemannstraße 13,8.669427,50.120479,10
+4,Westend-Süd,Kronberger Straße 10,8.669276,50.120168,10
+4,Westend-Süd,Telemannstraße 11,8.66946,50.120369,10
+26,Ginnheim,Woogstraße 45,8.645414,50.144879,1
+28,Eschersheim,Nußzeil 36-38,8.658681,50.158724,4
+41,Sossenheim,Alt-Sossenheim 64,8.565044,50.118739,1
+22,Praunheim,Damaschkeanger 23,8.618384,50.148132,2
+46,Bergen-Enkheim,Marktstraße 81a,8.75794,50.156661,1
+26,Ginnheim,Höhenblick 52a,8.653109,50.147808,5
+27,Dornbusch,Eschersheimer Landstraße 218,8.671918,50.13626,5
+11,Gallus,Frankenallee 55,8.649479,50.106235,5
+36,Höchst,Windthorststraße 69,8.548892,50.111411,1
+36,Höchst,Windthorststraße 61,8.548924,50.111137,1
+42,Nieder-Erlenbach,Alt-Erlenbach 27,8.71099,50.202241,1
+9,Bornheim,Dietrich-Bonhoeffer-Weg 80,8.70342,50.139702,3
+9,Bornheim,Dietrich-Bonhoeffer-Weg 90,8.703759,50.13983,3
+47,Frankfurter Berg,Im Hilgenfeld 21,8.672835,50.170968,1
+43,Kalbach-Riedberg,Im Hain 4a,8.641732,50.189454,1
+37,Nied,Landauer Straße 36,8.574682,50.095487,1
+21,Hausen,Alt-Hausen 7,8.624547,50.132479,2
+2,Innenstadt,Kaiserhofstraße 9,8.674544,50.115049,6
+2,Innenstadt,Kaiserhofstraße 5,8.67448,50.114861,10
+2,Innenstadt,Kleine Hochstraße 4,8.674234,50.115079,6
+2,Innenstadt,Kaiserhofstraße 19,8.674767,50.115602,6
+14,Sachsenhausen-Süd,Gemündener Straße 10,8.697227,50.09448,5
+42,Nieder-Erlenbach,Hinterm Hain 16,8.708673,50.201512,1
+8,Ostend,Brüder-Grimm-Straße 57,8.71155,50.120611,6
+8,Ostend,Brüder-Grimm-Straße 55,8.711335,50.120526,6
+11,Gallus,Pariser Straße 50,8.626804,50.108941,4
+39,Zeilsheim,Erfurter Weg 34,8.497679,50.094359,1
+35,Fechenheim,Konstanzer Straße 16,8.765127,50.12507,1
+18,Schwanheim,Silcherstraße 14a,8.584798,50.08438,1
+47,Frankfurter Berg,Fliederweg 24,8.674717,50.165668,1
+22,Praunheim,Muthesiusweg 6,8.606306,50.143766,2
+19,Griesheim,Kiebitzpfad 4,8.589524,50.103046,1
+38,Sindlingen,Alt-Sindlingen 8,8.518849,50.08079,1
+47,Frankfurter Berg,Ebereschenweg 14,8.668653,50.16648,1
+29,Eckenheim,Eckenheimer Landstraße 453,8.681807,50.147886,3
+6,Nordend-West,Hebelstraße 23,8.686582,50.121216,8
+1,Altstadt,Fahrtor 1,8.681933,50.109463,8
+1,Altstadt,Buchgasse 6,8.679951,50.109785,8
+1,Altstadt,Bethmannstraße 5,8.68125,50.11046,8
+1,Altstadt,Paulsplatz 7,8.6807,50.110502,8
+1,Altstadt,Mainkai 36,8.681497,50.109278,8
+1,Altstadt,Mainkai 35,8.681745,50.109372,8
+1,Altstadt,Mainkai 38,8.681012,50.10916,8
+32,Berkersheim,Im Klingenfeld 73,8.690343,50.168779,1
+17,Niederrad,Kelsterbacher Straße 55,8.642952,50.088537,1
+17,Niederrad,Kelsterbacher Straße 57,8.642802,50.088535,1
+17,Niederrad,Schwanheimer Straße 42,8.64259,50.088132,1
+47,Frankfurter Berg,Rotdornweg 86,8.670545,50.169035,1
+47,Frankfurter Berg,Rotdornweg 96,8.670893,50.169205,1
+16,Oberrad,Offenbacher Landstraße 251,8.716445,50.099744,1
+13,Sachsenhausen-Nord,Schneckenhofstraße 30,8.67728,50.10112,8
+19,Griesheim,Auf dem Schafberg 30a,8.611593,50.093469,1
+20,Rödelheim,In der Au 55,8.603713,50.11863,1
+27,Dornbusch,Heinrich-Rößler-Straße 6,8.668344,50.147038,4
+42,Nieder-Erlenbach,Bornweg 31,8.710817,50.200314,1
+30,Preungesheim,Flutgraben 21,8.686893,50.15703,1
+40,Unterliederbach,Teutonenweg 32,8.542448,50.115986,1
+25,Niederursel,Thomas-Mann-Straße 43,8.61841,50.162811,1
+35,Fechenheim,Birsteiner Straße 71a,8.752989,50.133236,1
+4,Westend-Süd,Klüberstraße 18,8.667268,50.113732,10
+30,Preungesheim,Marbachweg 59,8.6983,50.14479,2
+30,Preungesheim,Marbachweg 59b,8.698494,50.144521,2
+10,Gutleutviertel,Hardenbergstraße 19,8.657243,50.10245,5
+10,Gutleutviertel,Heidelberger Straße 18,8.655655,50.101833,5
+10,Gutleutviertel,Heidelberger Straße 22,8.655557,50.101968,5
+10,Gutleutviertel,Heidelberger Straße 24,8.655494,50.102053,5
+10,Gutleutviertel,Schönstraße 38,8.655862,50.101714,5
+10,Gutleutviertel,Schönstraße 36,8.655965,50.101747,5
+10,Gutleutviertel,Hardenbergstraße 23,8.657137,50.102586,5
+10,Gutleutviertel,Mannheimer Straße 99,8.655883,50.102142,5
+16,Oberrad,Buchrainstraße 33,8.724691,50.097962,2
+17,Niederrad,Adolfstraße 6,8.647515,50.084365,1
+16,Oberrad,Buchrainstraße 80,8.724836,50.094617,1
+45,Nieder-Eschbach,Albert-Schweitzer-Straße 104,8.667697,50.201158,1
+45,Nieder-Eschbach,Albert-Schweitzer-Straße 100,8.667959,50.201192,1
+12,Bockenheim,Robert-Mayer-Straße 29,8.647421,50.116895,6
+21,Hausen,Langweidenstraße 28,8.632475,50.131731,3
+41,Sossenheim,Dottenfeldstraße 24a,8.568252,50.119352,1
+43,Kalbach-Riedberg,An der Wellenburg 31,8.634627,50.185611,1
+43,Kalbach-Riedberg,An der Wellenburg 19,8.634813,50.185865,1
+9,Bornheim,Seckbacher Landstraße 18,8.710769,50.131913,3
+5,Westend-Nord,Joachim-Becher-Straße 2,8.663208,50.131856,2
+17,Niederrad,Heinrich-Seliger-Straße 24,8.643218,50.08069,1
+9,Bornheim,Stockheimer Straße 34,8.715506,50.127459,5
+46,Bergen-Enkheim,Fritz-Schubert-Ring 69,8.758994,50.154689,3
+25,Niederursel,Herzbergstraße 10,8.629943,50.165315,2
+40,Unterliederbach,Gotenstraße 42a,8.541654,50.110352,1
+1,Altstadt,Fahrgasse 17,8.686646,50.110894,8
+20,Rödelheim,Bottenhorner Weg 32,8.600869,50.119379,1
+35,Fechenheim,Am Saalenbusch 7,8.76338,50.124928,1
+35,Fechenheim,Am Saalenbusch 9,8.763246,50.124926,1
+31,Bonames,Ludwig-Ruppel-Straße 77,8.659235,50.18042,1
+31,Bonames,Ludwig-Ruppel-Straße 91,8.659691,50.180448,1
+39,Zeilsheim,Ciolfstraße 4,8.488423,50.095475,1
+4,Westend-Süd,Beethovenstraße 2,8.657527,50.111912,7
+32,Berkersheim,Eibenweg 62,8.688481,50.167389,1
+20,Rödelheim,Friedrich-Kahl-Straße 14,8.592444,50.132482,1
+46,Bergen-Enkheim,Taschnerstraße 50,8.749349,50.146499,1
+39,Zeilsheim,Butznickelweg 36,8.503282,50.097395,1
+11,Gallus,Cordierstraße 27,8.623802,50.099904,2
+11,Gallus,Cordierstraße 21,8.623583,50.100196,1
+32,Berkersheim,Am Herrenhof 2,8.696301,50.173297,1
+31,Bonames,Homburger Hohl 45c,8.662114,50.185485,1
+44,Harheim,Eckstraße 8,8.693881,50.179597,1
+35,Fechenheim,Martin-Böff-Gasse 24,8.771507,50.120713,1
+2,Innenstadt,Heiligkreuzgasse 9,8.691979,50.115218,5
+47,Frankfurter Berg,Sonnentaustraße 18,8.682556,50.165682,1
+25,Niederursel,Oswaltstraße 21,8.626241,50.164088,2
+28,Eschersheim,Klarastraße 18,8.664264,50.152261,4
+31,Bonames,Hugo-Sinzheimer-Straße 56,8.667166,50.186526,1
+46,Bergen-Enkheim,Hohe Straße 7,8.76404,50.159453,1
+30,Preungesheim,Am Dorfgarten 19,8.69208,50.155697,2
+11,Gallus,Mainzer Landstraße 243,8.646803,50.103722,3
+9,Bornheim,Roßdorfer Straße 25,8.707142,50.123966,6
+20,Rödelheim,Radilostraße 22,8.609118,50.124543,1
+28,Eschersheim,Allendorfer Straße 83,8.665928,50.154571,5
+32,Berkersheim,Am Dachsberg 110,8.692517,50.164604,1
+32,Berkersheim,Am Dachsberg 110b,8.692201,50.164635,1
+12,Bockenheim,Am Römerhof 17,8.61417,50.107168,1
+22,Praunheim,In den Grummetwiesen 13,8.625073,50.14279,1
+41,Sossenheim,Toni-Sender-Straße 49,8.568649,50.12475,1
+41,Sossenheim,Toni-Sender-Straße 59,8.569006,50.124902,1
+28,Eschersheim,Kirchhainer Straße 51,8.667172,50.155359,4
+30,Preungesheim,Marbachweg 90,8.698435,50.145196,2
+28,Eschersheim,Landgraf-Philipp-Straße 59,8.660195,50.150576,5
+18,Schwanheim,Zur Frankenfurt 13,8.615279,50.086743,1
+6,Nordend-West,Falkensteiner Straße 36,8.678273,50.130972,9
+4,Westend-Süd,Kettenhofweg 72,8.662399,50.116054,10
+26,Ginnheim,Im Braungeröll 9,8.649884,50.142603,1
+8,Ostend,Linnéstraße 23a,8.707927,50.121979,5
+8,Ostend,Bornheimer Landwehr 30,8.707166,50.122615,6
+8,Ostend,Linnéstraße 33,8.707834,50.121288,6
+7,Nordend-Ost,Rotlintstraße 67,8.694776,50.12874,6
+32,Berkersheim,Am Traubengarten 8,8.696913,50.174066,1
+9,Bornheim,Berger Straße 312,8.714447,50.130275,2
+29,Eckenheim,Marbachweg 228,8.684143,50.142386,3
+29,Eckenheim,Marbachweg 230,8.684016,50.142354,3
+11,Gallus,Rebstöcker Straße 49e,8.628303,50.099556,2
+13,Sachsenhausen-Nord,Walter-Kolb-Straße 16a,8.684687,50.105391,8
+29,Eckenheim,Eckenheimer Landstraße 465a,8.680771,50.148509,2
+12,Bockenheim,Gebrüder-Wright-Straße 5,8.626143,50.112659,4
+6,Nordend-West,Falkensteiner Straße 26,8.679244,50.130529,9
+20,Rödelheim,Zentmarkweg 26,8.603068,50.125209,1
+24,Heddernheim,Augustusstraße 18,8.643094,50.1598,1
+11,Gallus,Kleyerstraße 112,8.625813,50.095813,3
+31,Bonames,Dornholzhäuser Straße 2,8.668835,50.183318,1
+40,Unterliederbach,Max-Hartig-Weg 15,8.526365,50.111344,1
+16,Oberrad,Wiener Straße 65,8.732102,50.098464,1
+26,Ginnheim,Ginnheimer Landstraße 136,8.646821,50.138952,3
+13,Sachsenhausen-Nord,Gutzkowstraße 75,8.68234,50.102102,8
+47,Frankfurter Berg,Homburger Landstraße 463,8.675185,50.170067,1
+8,Ostend,Parlamentsstraße 31,8.716375,50.121813,5
+8,Ostend,Beselerstraße 11,8.716193,50.121561,5
+8,Ostend,Parlamentsstraße 25,8.716254,50.121613,5
+43,Kalbach-Riedberg,Konrad-Zuse-Straße 37,8.634325,50.177466,4
+30,Preungesheim,Alkmenestraße 103,8.702858,50.152729,1
+30,Preungesheim,Alkmenestraße 105,8.702843,50.152779,1
+46,Bergen-Enkheim,An der Ruhbank 6,8.766312,50.157817,1
+35,Fechenheim,An der Seehecke 17,8.764318,50.124398,1
+28,Eschersheim,Zehnmorgenstraße 23,8.658578,50.159821,3
+8,Ostend,Ostparkstraße 16,8.721241,50.118037,
+46,Bergen-Enkheim,Neuer Weg 11,8.749584,50.153973,3
+46,Bergen-Enkheim,Neuer Weg 13,8.749615,50.153892,3
+11,Gallus,Niedernhausener Straße 53,8.630468,50.107045,5
+32,Berkersheim,Eibenweg 12,8.688246,50.165925,1
+42,Nieder-Erlenbach,Alte Fahrt 9,8.710151,50.20197,1
+42,Nieder-Erlenbach,Alte Fahrt 7,8.710006,50.201957,1
+4,Westend-Süd,Rheinstraße 21,8.658605,50.112111,10
+40,Unterliederbach,Karl-König-Weg 71,8.53376,50.105426,1
+40,Unterliederbach,Karl-König-Weg 69,8.533874,50.105455,1
+21,Hausen,Peter-Zenger-Straße 23,8.625692,50.130808,2
+39,Zeilsheim,Coburger Weg 7,8.501688,50.095894,1
+39,Zeilsheim,Kranentrank 3,8.501048,50.095487,1
+30,Preungesheim,Hochschildstraße 31,8.69531,50.14629,2
+47,Frankfurter Berg,Schlehenweg 15,8.676058,50.165473,1
+40,Unterliederbach,Hortensienring 16,8.525996,50.104423,1
+16,Oberrad,Offenbacher Landstraße 232,8.714695,50.099272,1
+29,Eckenheim,Flensburger Straße 13,8.679522,50.14234,3
+29,Eckenheim,Flensburger Straße 15,8.67947,50.142476,3
+29,Eckenheim,Flensburger Straße 17,8.679408,50.142601,3
+7,Nordend-Ost,Am Wasserpark 29,8.69894,50.138195,3
+40,Unterliederbach,Langobardenweg 16,8.539071,50.113781,1
+29,Eckenheim,Gederner Straße 33,8.68852,50.149198,1
+11,Gallus,Hornauer Straße 3,8.628888,50.103819,3
+25,Niederursel,Hammarskjöldring 196,8.624644,50.163663,2
+41,Sossenheim,Carl-Sonnenschein-Straße 16,8.57199,50.125988,1
+9,Bornheim,Saalburgallee 5,8.710697,50.1257,5
+42,Nieder-Erlenbach,Pommernstraße 9a,8.702902,50.205454,1
+42,Nieder-Erlenbach,Lochmühlstraße 4,8.707394,50.202957,1
+32,Berkersheim,Eibenweg 29,8.688063,50.166756,1
+30,Preungesheim,An den Drei Hohen 15,8.695579,50.156893,2
+30,Preungesheim,An den Drei Hohen 19b,8.695334,50.156828,2
+47,Frankfurter Berg,Holunderweg 109,8.672388,50.163649,1
+47,Frankfurter Berg,Holunderweg 105,8.672504,50.163689,1
+22,Praunheim,Westring 29,8.613363,50.133226,1
+38,Sindlingen,Zur Friedenseiche 2,8.513927,50.077923,1
+25,Niederursel,Gerhart-Hauptmann-Ring 372,8.620208,50.158273,1
+8,Ostend,Ostendstraße 31,8.697822,50.111399,5
+45,Nieder-Eschbach,Wilhelm-Flögel-Ring 17,8.663262,50.199448,1
+8,Ostend,Habsburgerallee 86,8.70755,50.117458,7
+7,Nordend-Ost,Bornheimer Landstraße 62,8.693267,50.123114,7
+7,Nordend-Ost,Burgstraße 5,8.695208,50.122922,8
+16,Oberrad,Wiener Straße 33,8.728687,50.098594,2
+16,Oberrad,Wiener Straße 31,8.729042,50.098543,2
+8,Ostend,Helmholtzstraße 36,8.707721,50.119529,6
+4,Westend-Süd,Gärtnerweg 5,8.677147,50.118956,8
+45,Nieder-Eschbach,Deuil-La-Barre-Straße 13,8.667452,50.197325,1
+13,Sachsenhausen-Nord,Diesterwegstraße 23,8.683643,50.100849,8
+39,Zeilsheim,Kegelbahn 20,8.49736,50.097709,1
+39,Zeilsheim,Saalfelder Straße 36,8.491986,50.096678,1
+31,Bonames,Ben-Gurion-Ring 136,8.659954,50.185671,1
+35,Fechenheim,Max-Eyth-Straße 62,8.76273,50.121772,1
+9,Bornheim,Dietrich-Bonhoeffer-Weg 20,8.700787,50.138714,3
+37,Nied,Luthmerstraße 21,8.570357,50.101501,1
+41,Sossenheim,Westerbachstraße 279-281,8.570632,50.123257,1
+2,Innenstadt,Elefantengasse 1,8.68638,50.117228,5
+2,Innenstadt,Rosenbergerstraße 1,8.686318,50.117364,5
+2,Innenstadt,Alte Gasse 6,8.686086,50.11723,5
+21,Hausen,Hausener Obergasse 29,8.623378,50.132463,1
+4,Westend-Süd,Unterlindau 65,8.667269,50.120877,9
+6,Nordend-West,Eckenheimer Landstraße 39,8.686042,50.122451,8
+14,Sachsenhausen-Süd,Mörfelder Landstraße 121a,8.683236,50.095492,6
+36,Höchst,Karl-Blum-Allee 20,8.551935,50.112797,1
+12,Bockenheim,Manskopfstraße 26,8.634394,50.113685,3
+12,Bockenheim,Manskopfstraße 12,8.634288,50.113295,3
+12,Bockenheim,Manskopfstraße 4,8.634227,50.113071,3
+37,Nied,Kurt-Blaum-Straße 20,8.5804,50.102444,2
+19,Griesheim,Auerhahnstraße 15,8.590202,50.10062,1
+46,Bergen-Enkheim,Ludwig-Klemann-Weg 6a,8.751578,50.157656,2
+36,Höchst,Emmerich-Josef-Straße 31b,8.547449,50.100777,1
+36,Höchst,Melchiorstraße 14,8.54768,50.100739,1
+27,Dornbusch,Fontanestraße 29,8.663618,50.148864,4
+14,Sachsenhausen-Süd,Wilhelm-Beer-Weg 87,8.706551,50.087678,1
+27,Dornbusch,Wilhelm-Busch-Straße 36,8.664496,50.147044,4
+39,Zeilsheim,Bielefelder Straße 20,8.505145,50.096027,1
+30,Preungesheim,Obere Kreuzäckerstraße 17,8.69336,50.150562,1
+13,Sachsenhausen-Nord,Passavantstraße 33,8.673798,50.097972,8
+30,Preungesheim,Homburger Landstraße 158a,8.692203,50.153238,2
+6,Nordend-West,Spohrstraße 7,8.691004,50.126575,8
+34,Seckbach,In den Zeuläckern 7a,8.722822,50.139763,2
+22,Praunheim,Steinbacher Hohl 53,8.613507,50.15125,1
+12,Bockenheim,Frauenlobstraße 25,8.652383,50.128941,6
+32,Berkersheim,Im Klingenfeld 75,8.690086,50.168825,1
+21,Hausen,Roßbachstraße 3,8.623753,50.132816,1
+28,Eschersheim,Anne-Frank-Straße 24,8.663151,50.160282,3
+32,Berkersheim,Berkersheimer Obergasse 12a,8.696877,50.171671,1
+32,Berkersheim,Am Herrenhof 19,8.696692,50.171557,1
+37,Nied,Heusingerstraße 55,8.578849,50.106986,1
+4,Westend-Süd,Im Trutz Frankfurt 37,8.6736,50.119779,9
+8,Ostend,Pfungststraße 7,8.705086,50.118265,6
+40,Unterliederbach,Wachtelweg 1,8.532297,50.105931,1
+14,Sachsenhausen-Süd,Miltenberger Straße 14a,8.699012,50.096141,5
+45,Nieder-Eschbach,Niedereschbacher Stadtweg 21,8.673522,50.197735,1
+42,Nieder-Erlenbach,Am Siegesbaum 31,8.708388,50.206865,1
+25,Niederursel,Gerhart-Hauptmann-Ring 23,8.617857,50.165592,1
+16,Oberrad,Kinzigstraße 8,8.71752,50.10021,1
+45,Nieder-Eschbach,Dahlienstraße 9,8.665963,50.202479,1
+45,Nieder-Eschbach,Dahlienstraße 5,8.666058,50.202367,1
+41,Sossenheim,Michaelstraße 55,8.562534,50.123347,1
+12,Bockenheim,Franz-Rücker-Allee 4,8.647369,50.125188,5
+16,Oberrad,Wellengasse 1,8.722282,50.100828,1
+33,Riederwald,Motzstraße 12,8.736957,50.127449,3
+33,Riederwald,Motzstraße 10,8.736659,50.127629,3
+33,Riederwald,Motzstraße 14,8.737255,50.127269,3
+28,Eschersheim,Langheckenweg 15,8.664611,50.151928,4
+39,Zeilsheim,Neu-Zeilsheim 9b,8.49315,50.098156,1
+26,Ginnheim,Woogstraße 34c,8.646284,50.145533,1
+25,Niederursel,Hammarskjöldring 192,8.625038,50.163527,2
+44,Harheim,Hermannspforte 38,8.689684,50.181637,1
+22,Praunheim,Kracauerstraße 1,8.625878,50.147367,5
+40,Unterliederbach,Euckenstraße 5,8.539826,50.110661,1
+10,Gutleutviertel,Stuttgarter Straße 29,8.662266,50.103728,4
+40,Unterliederbach,Wachtelweg 2,8.532075,50.106211,1
+31,Bonames,Rauschenbachstraße 5,8.66279,50.183501,1
+19,Griesheim,Jägerallee 14,8.591204,50.101257,1
+40,Unterliederbach,Königsteiner Straße 83,8.540465,50.10868,1
+45,Nieder-Eschbach,Leo-Tolstoj-Straße 10,8.669081,50.203878,1
+33,Riederwald,Görresstraße 9,8.734815,50.130637,1
+33,Riederwald,Görresstraße 11,8.734823,50.130588,1
+8,Ostend,Gagernstraße 13,8.713516,50.121281,5
+45,Nieder-Eschbach,Urseler Weg 39a,8.66556,50.201598,1
+40,Unterliederbach,Rugierstraße 98,8.542801,50.114333,1
+45,Nieder-Eschbach,Homburger Landstraße 841a,8.666098,50.197344,1
+6,Nordend-West,Vogtstraße 60,8.675432,50.126269,9
+14,Sachsenhausen-Süd,Schützenhüttenweg 77,8.686108,50.089553,5
+13,Sachsenhausen-Nord,Holbeinstraße 13,8.674695,50.101785,8
+6,Nordend-West,Koselstraße 5,8.690861,50.12326,8
+39,Zeilsheim,Klosterhofstraße 59,8.498297,50.091912,1
+26,Ginnheim,Sudermannstraße 27,8.656717,50.140094,3
+21,Hausen,Im Eichwäldchen 9,8.623289,50.136989,3
+40,Unterliederbach,Legienstraße 30,8.534431,50.11199,1
+40,Unterliederbach,Seebachstraße 31,8.535368,50.104787,1
+29,Eckenheim,Feuerwehrstraße 38,8.690976,50.145147,1
+6,Nordend-West,Adlerflychtstraße 35,8.682394,50.123693,8
+38,Sindlingen,Johann-Sittig-Straße 8,8.515213,50.079829,1
+28,Eschersheim,Am Gabelacker 44,8.664473,50.162843,2
+46,Bergen-Enkheim,Fritz-Schubert-Ring 35,8.763275,50.152947,1
+32,Berkersheim,Im Klingenfeld 41,8.693369,50.16983,2
+20,Rödelheim,Alt-Rödelheim 28,8.612664,50.12543,1
+35,Fechenheim,Leo-Gans-Straße 47,8.763718,50.122603,1
+27,Dornbusch,Schönwetterstraße 3,8.682351,50.139356,5
+35,Fechenheim,Baumertstraße 28,8.768345,50.123623,1
+16,Oberrad,Mathildenstraße 23,8.722317,50.098232,2
+39,Zeilsheim,Lenzenbergstraße 23,8.504866,50.098368,1
+21,Hausen,Am Ziehgraben 21,8.621916,50.138125,3
+25,Niederursel,Praunheimer Weg 31,8.620751,50.164607,1
+40,Unterliederbach,Hunsrückstraße 44,8.530262,50.108425,1
+20,Rödelheim,Zentmarkweg 72a,8.599515,50.124934,1
+4,Westend-Süd,Feldbergstraße 27,8.662757,50.122064,10
+4,Westend-Süd,Feldbergstraße 21,8.663334,50.122177,10
+13,Sachsenhausen-Nord,Böcklinstraße 7,8.675841,50.099479,8
+6,Nordend-West,Heinestraße 12,8.676246,50.123266,9
+17,Niederrad,Gerauer Straße 98b,8.646837,50.078665,1
+27,Dornbusch,Geigerstraße 18,8.670124,50.147775,4
+27,Dornbusch,Geigerstraße 16,8.670141,50.147729,4
+10,Gutleutviertel,Heidelberger Straße 9,8.655887,50.10088,5
+10,Gutleutviertel,Heidelberger Straße 7,8.655976,50.100811,5
+10,Gutleutviertel,Heilbronner Straße 12,8.654903,50.100969,5
+10,Gutleutviertel,Heidelberger Straße 23,8.655284,50.101454,5
+10,Gutleutviertel,Gutleutstraße 180,8.655562,50.100325,5
+10,Gutleutviertel,Heilbronner Straße 14,8.65466,50.101108,5
+43,Kalbach-Riedberg,Helene-Lange-Straße 47,8.640496,50.180808,2
+41,Sossenheim,Auf der Schanz 1a,8.562732,50.120188,1
+46,Bergen-Enkheim,Florianweg 28,8.748181,50.148341,1
+44,Harheim,Im Niederfeld 54,8.688093,50.181605,1
+43,Kalbach-Riedberg,Konrad-Zuse-Straße 22,8.63437,50.176783,1
+16,Oberrad,Gruneliusstraße 107,8.722616,50.099643,2
+43,Kalbach-Riedberg,Im Brombeerfeld 74,8.645491,50.188906,1
+39,Zeilsheim,Bechtenwaldstraße 71,8.502774,50.099321,1
+2,Innenstadt,Rathenauplatz 1,8.676001,50.114069,10
+2,Innenstadt,Große Bockenheimer Straße 8-10,8.675448,50.114247,
+5,Westend-Nord,Wolfsgangstraße 92,8.672795,50.124055,9
+5,Westend-Nord,Fürstenbergerstraße 167,8.673081,50.124578,9
+26,Ginnheim,Ginnheimer Landstraße 108,8.646078,50.137483,4
+42,Nieder-Erlenbach,Am Ohlenstück 75,8.705832,50.200824,1
+42,Nieder-Erlenbach,Am Ohlenstück 79,8.705633,50.200729,1
+1,Altstadt,Neue Kräme 31,8.681046,50.112496,6
+1,Altstadt,Neue Kräme 25,8.68123,50.112123,6
+1,Altstadt,Neue Kräme 27,8.681206,50.112208,6
+1,Altstadt,Neue Kräme 21,8.681328,50.111896,6
+1,Altstadt,Sandhofpassage 29,8.680856,50.112285,
+1,Altstadt,Berliner Straße 42,8.681151,50.111811,6
+22,Praunheim,Ludwig-Landmann-Straße 152,8.613709,50.136812,1
+41,Sossenheim,Johann-Klohmann-Straße 1,8.554483,50.113705,
+43,Kalbach-Riedberg,In der Wink 7a,8.637677,50.189779,1
+31,Bonames,Fleckenbühlstraße 19,8.659796,50.181894,1
+31,Bonames,Fleckenbühlstraße 23,8.66008,50.182202,1
+31,Bonames,Fleckenbühlstraße 25,8.660184,50.182349,1
+38,Sindlingen,Steinmetzstraße 23,8.511535,50.07898,1
+24,Heddernheim,Augustusstraße 28,8.642721,50.159231,1
+1,Altstadt,Battonnstraße 50,8.687667,50.112775,6
+1,Altstadt,Fahrgasse 90,8.686375,50.113331,4
+1,Altstadt,An der Staufenmauer 5,8.687056,50.1136,5
+1,Altstadt,Fahrgasse 88,8.686367,50.113113,4
+1,Altstadt,An der Staufenmauer 3,8.687162,50.11345,5
+5,Westend-Nord,Henry-Budge-Straße 50,8.670319,50.136226,3
+5,Westend-Nord,Henry-Budge-Straße 52,8.670273,50.136398,3
+5,Westend-Nord,Henry-Budge-Straße 54,8.67022,50.136569,3
+24,Heddernheim,Im Burgfeld 231,8.627575,50.150969,3
+21,Hausen,In den Waldgärten 31,8.620934,50.135816,2
+22,Praunheim,Dietrichstraße 33,8.62569,50.157319,1
+19,Griesheim,Zum Linnegraben 10,8.597408,50.101147,1
+24,Heddernheim,Severusstraße 65,8.642476,50.156478,1
+9,Bornheim,Dietrich-Bonhoeffer-Weg 83,8.704785,50.140676,2
+14,Sachsenhausen-Süd,Liegnitzer Straße 16,8.673129,50.08993,4
+22,Praunheim,Josef-Wirmer-Straße 108,8.606122,50.135598,1
+38,Sindlingen,Allesinastraße 19,8.516524,50.078357,1
+28,Eschersheim,Neumannstraße 77,8.66221,50.152995,4
+43,Kalbach-Riedberg,Konrad-Zuse-Straße 14g,8.633898,50.176072,1
+28,Eschersheim,Amöneburger Straße 28,8.668955,50.155345,3
+8,Ostend,Alfred-Brehm-Platz 11,8.697678,50.116546,6
+24,Heddernheim,An der Ringmauer 108,8.641437,50.152972,1
+24,Heddernheim,An der Ringmauer 126,8.640892,50.152624,1
+29,Eckenheim,Steinkleestraße 29b,8.682519,50.15141,1
+32,Berkersheim,Eibenweg 66,8.688391,50.167583,1
+35,Fechenheim,Lauterbacher Straße 9,8.751248,50.134738,1
+29,Eckenheim,Matternstraße 72,8.683546,50.149069,2
+39,Zeilsheim,Hesselbergweg 15,8.5075,50.098055,1
+32,Berkersheim,Im Klingenfeld 7,8.696385,50.171109,1
+34,Seckbach,Hartmannweg 9,8.707579,50.144767,1
+13,Sachsenhausen-Nord,Walter-Kolb-Straße 20,8.683964,50.105023,8
+6,Nordend-West,Jahnstraße 51,8.680254,50.120171,8
+6,Nordend-West,Eschenheimer Anlage 32,8.680762,50.119297,8
+6,Nordend-West,Oeder Weg 34,8.680036,50.120157,7
+26,Ginnheim,Wilhelm-Epstein-Straße 17,8.647152,50.137116,5
+32,Berkersheim,Eibenweg 50,8.688521,50.167094,1
+31,Bonames,Theodor-Thomas-Straße 9,8.664075,50.187505,1
+4,Westend-Süd,Ulmenstraße 1,8.664866,50.113151,10
+4,Westend-Süd,Guiollettstraße 33,8.664998,50.113959,
+17,Niederrad,Paul-Gerhardt-Ring 46,8.640644,50.07914,3
+7,Nordend-Ost,Bernhard-Becker-Straße 15,8.699771,50.138221,3
+41,Sossenheim,Alpenroder Straße 43,8.560987,50.123456,1
+6,Nordend-West,Neuhofstraße 53,8.686516,50.125023,8
+46,Bergen-Enkheim,Schelmenweg 2,8.749547,50.157134,2
+27,Dornbusch,Hügelstraße 93,8.66933,50.148482,3
+27,Dornbusch,Grafenstraße 15,8.670501,50.148616,3
+11,Gallus,Altenhainer Straße 15,8.63049,50.106738,4
+28,Eschersheim,Bonameser Straße 39,8.656445,50.16481,1
+28,Eschersheim,Bonameser Straße 41,8.656439,50.164901,1
+37,Nied,An der Wörthspitze 7,8.563864,50.099581,1
+8,Ostend,Ostendstraße 15,8.695969,50.111199,5
+42,Nieder-Erlenbach,Zum Schäferköppel 26,8.709661,50.205939,1
+29,Eckenheim,Büdinger Straße 12,8.68481,50.151378,1
+31,Bonames,Friedrichsdorfer Straße 39,8.668592,50.185387,1
+31,Bonames,Unterer Kalbacher Weg 53,8.657433,50.182108,1
+31,Bonames,Unterer Kalbacher Weg 51a,8.657482,50.182097,1
+45,Nieder-Eschbach,Deuil-La-Barre-Straße 100,8.677453,50.201907,1
+47,Frankfurter Berg,Wickenweg 57b,8.671668,50.168388,1
+47,Frankfurter Berg,Hagebuttenweg 16,8.677823,50.167558,1
+18,Schwanheim,Hegarstraße 33a,8.58325,50.084197,1
+34,Seckbach,Auerfeldstraße 16,8.722967,50.145427,2
+7,Nordend-Ost,Rotlintstraße 4,8.692667,50.123856,8
+17,Niederrad,Kelsterbacher Straße 28a,8.64453,50.089259,1
+14,Sachsenhausen-Süd,Ziegelhüttenweg 1-3,8.682032,50.094754,5
+16,Oberrad,Mathildenstraße 1a,8.722136,50.099985,2
+7,Nordend-Ost,Dortelweiler Straße 53,8.70509,50.134342,3
+35,Fechenheim,Starkenburger Straße 54-56,8.770519,50.118034,1
+33,Riederwald,Am Erlenbruch 128,8.738137,50.131194,1
+5,Westend-Nord,Am Dornbusch 37,8.66609,50.136793,4
+26,Ginnheim,Ginnheimer Stadtweg 156,8.652328,50.139636,3
+31,Bonames,Homburger Hohl 17,8.663931,50.184251,1
+14,Sachsenhausen-Süd,Großer Hasenpfad 43,8.686782,50.096312,6
+4,Westend-Süd,Kettenhofweg 80,8.661492,50.116152,10
+30,Preungesheim,An den Drei Hohen 51,8.695342,50.157871,1
+35,Fechenheim,Dieburger Straße 19,8.767083,50.114979,1
+46,Bergen-Enkheim,Volkshausstraße 15,8.752028,50.14326,1
+7,Nordend-Ost,Herderstraße 17,8.694476,50.119393,6
+43,Kalbach-Riedberg,Am Bonifatiusbrunnen 65,8.63934,50.174345,2
+34,Seckbach,Wilhelmshöher Straße 183b,8.729253,50.146351,1
+8,Ostend,Robert-Blum-Straße 2,8.71007,50.116392,
+40,Unterliederbach,Sieringstraße 60,8.544405,50.111789,1
+33,Riederwald,Theodor-Haubach-Weg 4,8.725754,50.127085,1
+33,Riederwald,Theodor-Haubach-Weg 2,8.725677,50.127266,1
+30,Preungesheim,Simon-Ochs-Straße 4,8.694168,50.144955,1
+14,Sachsenhausen-Süd,Mörfelder Landstraße 165,8.680007,50.094352,4
+12,Bockenheim,Cretzschmarstraße 16,8.652963,50.128171,6
+44,Harheim,Haintalstraße 13,8.686913,50.1828,1
+32,Berkersheim,An der Roseneller 6d,8.699295,50.173332,1
+32,Berkersheim,An der Roseneller 8,8.699378,50.173301,1
+32,Berkersheim,An der Roseneller 6,8.699033,50.173493,1
+42,Nieder-Erlenbach,Märker Straße 24,8.707895,50.199175,1
+25,Niederursel,Rudolf-Hilferding-Straße 50,8.620136,50.156247,1
+36,Höchst,Sossenheimer Weg 164B,8.552693,50.114972,1
+11,Gallus,Frankenallee 359,8.616579,50.10185,2
+14,Sachsenhausen-Süd,Offenbacher Landstraße 504,8.742487,50.100601,1
+6,Nordend-West,Schlosserstraße 6,8.680932,50.130463,9
+39,Zeilsheim,Kegelbahn 26,8.497696,50.097825,1
+37,Nied,Oeserstraße 25,8.569592,50.102468,1
+37,Nied,Luthmerstraße 2,8.569685,50.102389,1
+40,Unterliederbach,Sossenheimer Weg 16,8.539573,50.111966,1
+45,Nieder-Eschbach,Deuil-La-Barre-Straße 52c,8.674183,50.199366,1
+46,Bergen-Enkheim,Victor-Slotosch-Straße 2,8.750852,50.144897,1
+24,Heddernheim,Kupferhammer 36,8.643726,50.165732,1
+16,Oberrad,Wasserhofstraße 17,8.724192,50.10155,2
+24,Heddernheim,Oberschelder Weg 20,8.637497,50.164323,1
+33,Riederwald,Harkortstraße 14,8.7396,50.127024,2
+19,Griesheim,Hartmannsweilerstraße 58,8.606041,50.091849,1
+47,Frankfurter Berg,Sonnentaustraße 59,8.68115,50.166521,1
+5,Westend-Nord,Freseniusstraße 10,8.665217,50.132396,4
+24,Heddernheim,Aßlarer Straße 30,8.643233,50.163929,2
+4,Westend-Süd,Schumannstraße 51,8.654609,50.117223,10
+21,Hausen,An der Lühe 12,8.623319,50.137811,2
+33,Riederwald,Harkortstraße 10,8.739468,50.127727,2
+7,Nordend-Ost,Rothschildallee 45,8.694225,50.128081,5
+28,Eschersheim,Lindenring 20,8.656609,50.15434,5
+11,Gallus,Mönchhofstraße 24a,8.615405,50.104468,1
+20,Rödelheim,Biedenkopfer Weg 24,8.604191,50.121534,1
+18,Schwanheim,Hainbuchenstraße 20,8.579776,50.084994,1
+32,Berkersheim,Buchsbaumweg 3,8.687427,50.166589,1
+29,Eckenheim,Niederbornstraße 43,8.680233,50.153046,1
+5,Westend-Nord,Eschersheimer Landstraße 283,8.670324,50.138026,4
+32,Berkersheim,Am Hohlacker 22,8.70048,50.172333,1
+32,Berkersheim,Am Hohlacker 20,8.700325,50.172458,1
+17,Niederrad,Adolf-Miersch-Straße 26,8.641252,50.082583,2
+2,Innenstadt,Brönnerstraße 22,8.682992,50.116843,7
+30,Preungesheim,Zorbachstraße 7,8.68966,50.153013,2
+7,Nordend-Ost,Bäckerweg 30,8.692013,50.12141,8
+12,Bockenheim,Mulanskystraße 12,8.642465,50.125843,6
+6,Nordend-West,Friedberger Landstraße 79,8.69148,50.124427,7
+6,Nordend-West,Lenaustraße 34,8.68964,50.124461,8
+8,Ostend,Auerswaldstraße 14,8.713905,50.119406,5
+41,Sossenheim,Carl-Sonnenschein-Straße 68,8.571546,50.127606,1
+35,Fechenheim,Pfortenstraße 57b,8.763814,50.121533,1
+30,Preungesheim,Wegscheidestraße 22,8.694683,50.151659,1
+27,Dornbusch,Eichendorffstraße 17,8.666865,50.138502,7
+43,Kalbach-Riedberg,Zum Bergwerk 22,8.633722,50.190495,1
+22,Praunheim,Egestraße 105,8.609184,50.136566,1
+22,Praunheim,Egestraße 107,8.609236,50.136507,1
+13,Sachsenhausen-Nord,Seehofstraße 23,8.694512,50.10567,5
+7,Nordend-Ost,Musikantenweg 24,8.696018,50.1193,7
+6,Nordend-West,Sternstraße 7,8.682357,50.11944,8
+45,Nieder-Eschbach,Heinrich-Berbalk-Straße 52b,8.668161,50.190334,1
+45,Nieder-Eschbach,Heinrich-Berbalk-Straße 52f,8.668469,50.190334,1
+18,Schwanheim,Nürburgstraße 10,8.575427,50.088531,2
+16,Oberrad,Goldbergweg 57,8.718156,50.095964,1
+10,Gutleutviertel,Wiesenhüttenplatz 25,8.666167,50.104871,5
+34,Seckbach,Atzelbergstraße 105,8.724609,50.142423,2
+20,Rödelheim,Röderichstraße 23,8.608739,50.125593,2
+14,Sachsenhausen-Süd,Gemündener Straße 17,8.697602,50.094998,5
+42,Nieder-Erlenbach,Am Ohlenstück 13,8.707037,50.199483,1
+4,Westend-Süd,Schumannstraße 47,8.654565,50.116909,9
+8,Ostend,Sandweg 114,8.701783,50.121992,7
+43,Kalbach-Riedberg,Am Hasensprung 12,8.638484,50.186561,1
+39,Zeilsheim,Arnstädter Weg 32,8.500557,50.091247,1
+8,Ostend,Beselerstraße 6,8.715528,50.12143,5
+38,Sindlingen,Weinbergstraße 21,8.518755,50.076288,1
+38,Sindlingen,Weinbergstraße 39,8.519458,50.076396,1
+40,Unterliederbach,Sieringstraße 28,8.543131,50.11016,1
+40,Unterliederbach,Sieringstraße 30,8.543304,50.110013,1
+30,Preungesheim,Am Borsdorfer 22,8.701889,50.154923,3
+5,Westend-Nord,Hansaallee 112,8.66884,50.132075,1
+11,Gallus,Hufnagelstraße 8,8.643743,50.103663,3
+11,Gallus,Hufnagelstraße 6,8.643864,50.103573,3
+27,Dornbusch,Gustav-Freytag-Straße 26,8.66552,50.141821,7
+9,Bornheim,Berger Straße 212,8.708372,50.126389,5
+8,Ostend,Brüder-Grimm-Straße 38,8.709526,50.119265,6
+36,Höchst,Gebeschusstraße 3,8.543668,50.105375,1
+7,Nordend-Ost,Seumestraße 14,8.697884,50.120754,6
+11,Gallus,Frankenallee 255,8.628361,50.102847,3
+11,Gallus,Frankenallee 257,8.628395,50.102718,3
+24,Heddernheim,Titusstraße 34,8.640783,50.159865,1
+24,Heddernheim,Titusstraße 30,8.64092,50.159822,1
+4,Westend-Süd,Reuterweg 69,8.670155,50.121513,8
+25,Niederursel,Louis-Pasteur-Straße 10,8.635947,50.167563,2
+22,Praunheim,Muthesiusweg 10,8.605649,50.143512,2
+36,Höchst,Gersthofer Straße 7,8.542001,50.100592,1
+36,Höchst,Ludwigshafener Straße 42,8.54179,50.100307,1
+39,Zeilsheim,Detmolder Platz 11,8.496586,50.092816,1
+36,Höchst,Karl-Blum-Allee 95,8.551203,50.113989,1
+20,Rödelheim,Westerbachstraße 1,8.607076,50.123699,1
+35,Fechenheim,Pfortenstraße 1,8.770246,50.122078,1
+42,Nieder-Erlenbach,Bornweg 36,8.710469,50.198796,1
+38,Sindlingen,Küferstraße 17,8.514276,50.081388,1
+38,Sindlingen,Küferstraße 11,8.51487,50.081463,1
+13,Sachsenhausen-Nord,Elisabethenstraße 14-16,8.688347,50.106002,5
+13,Sachsenhausen-Nord,Elisabethenstraße 2,8.689276,50.105704,5
+39,Zeilsheim,Klosterhofstraße 146,8.498514,50.091524,1
+39,Zeilsheim,Hildburghäuser Weg 2,8.498475,50.096648,1
+42,Nieder-Erlenbach,Erlenbacher Stadtweg 32,8.707495,50.19997,1
+24,Heddernheim,Hadrianstraße 11,8.636316,50.152794,1
+2,Innenstadt,Große Friedberger Straße 32,8.686415,50.116184,4
+2,Innenstadt,Große Friedberger Straße 16-20,8.686544,50.115517,4
+39,Zeilsheim,Klosterhofstraße 18,8.489341,50.095784,1
+39,Zeilsheim,Katzenstirn 2,8.501862,50.096833,1
+17,Niederrad,Güntherstraße 11,8.648935,50.083187,3
+20,Rödelheim,Im Füldchen 4,8.618648,50.12295,4
+21,Hausen,Am Ziehgraben 9,8.623284,50.138118,3

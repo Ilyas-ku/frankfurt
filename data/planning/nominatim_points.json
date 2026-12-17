@@ -1,0 +1,241 @@
+{
+"Platz der Republik": [
+8.6601871,
+50.1102454,
+"Platz der Republik, Westend Süd, Innenstadt 2, Frankfurt am Main, Hess",
+"square"
+],
+"Güterplatz": [
+8.6555616,
+50.1077207,
+"Güterplatz, Gallus, Innenstadt 1, Frankfurt am Main, Hessen, 60327, De",
+"secondary"
+],
+"Emser Brücke": [
+8.6436864,
+50.1071387,
+"Emser Brücke, Europaviertel, Gallus, Innenstadt 1, Frankfurt am Main, ",
+"unclassified"
+],
+"Frankfurt Höchst Bahnhof": [
+8.5420871,
+50.1027438,
+"Frankfurt-Höchst, Adelonstraße, Höchst, West, Frankfurt am Main, Hesse",
+"station"
+],
+"Eschborn Süd Bahnhof": null,
+"Frankfurt-Sossenheim": [
+8.587759,
+50.1267876,
+"Oberlandesgerichts Frankfurt am Main (Außenstelle Sossenheim), 20, Wil",
+"courthouse"
+],
+"Frankfurt Flughafen Regionalbahnhof": [
+8.5717548,
+50.051299,
+"Frankfurt am Main Flughafen Regionalbahnhof, Ankunftbogen, Flughafen, ",
+"station"
+],
+"Bahnhof Frankfurt Stadion": [
+8.6330468,
+50.0682137,
+"Frankfurt am Main Stadion, Flughafenstraße, Sachsenhausen Süd, Sachsen",
+"station"
+],
+"Neu-Isenburg Bahnhof": [
+8.6060909,
+50.0364883,
+"Bahnhof, Flughafenstraße, Zeppelinheim, Neu-Isenburg, Landkreis Offenb",
+"bus_stop"
+],
+"Ostendstraße S-Bahn": null,
+"Danziger Platz": [
+8.7072967,
+50.1130031,
+"Danziger Platz, Ostend, Bornheim/Ostend, Frankfurt am Main, Hessen, 60",
+"primary"
+],
+"Bahnhof Mainkur": [
+8.767312,
+50.1345505,
+"Frankfurt-Mainkur, An der Mainkur, Fechenheim, Ost, Frankfurt am Main,",
+"station"
+],
+"Frankfurt Hauptbahnhof": [
+8.6625808,
+50.1066539,
+"Frankfurt (Main) Hauptbahnhof, Mannheimer Straße, Gallus, Innenstadt 1",
+"station"
+],
+"Sportzentrum Bornheim": [
+8.7172956,
+50.1323317,
+"Sportcenter Bornheim, 64, Inheidener Straße, Bornheim, Bornheim/Ostend",
+"sports_centre"
+],
+"Straßburger Straße, Goldstein": null,
+"Baseler Platz": [
+8.6640832,
+50.1034231,
+"Baseler Platz, Gutleutviertel, Innenstadt 1, Frankfurt am Main, Hessen",
+"park"
+],
+"Westhafen Frankfurt": [
+8.6593525,
+50.0988857,
+"Westhafen, Gutleutviertel, Innenstadt 1, Frankfurt am Main, Hessen, De",
+"navigation"
+],
+"Theodor-Stern-Kai": [
+8.6563887,
+50.0951548,
+"Theodor-Stern-Kai, Sachsenhausen Nord, Sachsenhausen, Süd, Frankfurt a",
+"secondary"
+],
+"Börneplatz": [
+8.6890419,
+50.111373,
+"Börneplatz, Innenstadt, Innenstadt 1, Frankfurt am Main, Hessen, 60311",
+"residential"
+],
+"Alte Brücke": [
+8.6877267,
+50.1086377,
+"Alte Brücke, Walter-Kolb-Straße, Sachsenhausen Nord, Sachsenhausen, Sü",
+"bridge"
+],
+"Lokalbahnhof": [
+8.6928445,
+50.1022138,
+"Lokalbahnhof, Mühlbruchstraße, Sachsenhausen Nord, Sachsenhausen, Süd,",
+"station"
+],
+"Zeilsheim": [
+8.4947834,
+50.0955649,
+"Zeilsheim, West, Frankfurt am Main, Hessen, Deutschland",
+"administrative"
+],
+"Main-Taunus-Zentrum": [
+8.5273802,
+50.1182348,
+"Main-Taunus Zentrum, Main-Taunus-Zentrum, Sulzbach (Taunus), Main-Taun",
+"mall"
+],
+"Südbahnhof Frankfurt": [
+8.6858912,
+50.0996454,
+"Südbahnhof, 51, Hedderichstraße, Sachsenhausen Nord, Sachsenhausen, Sü",
+"train_station"
+],
+"Sachsenhäuser Warte": [
+8.69116,
+50.0883683,
+"Sachsenhäuser Warte, 279, Darmstädter Landstraße, Sachsenhausen Süd, S",
+"tower"
+],
+"Enkheim U-Bahn": null,
+"Riedschule Enkheim": [
+8.7626054,
+50.1483355,
+"Schule am Ried, 65, Barbarossastraße, Enkheim, Bergen-Enkheim, Frankfu",
+"school"
+],
+"Seckbacher Landstraße": [
+8.7117066,
+50.1337504,
+"Seckbacher Landstraße, Bornheim, Bornheim/Ostend, Frankfurt am Main, H",
+"halt"
+],
+"Atzelberg": [
+8.7110102,
+50.140616,
+"Der Atzelberg, KGV Cronberger e.V. Anlage 2, Seckbach, Ost, Frankfurt ",
+"locality"
+],
+"Seckbach": [
+8.7258861,
+50.1434285,
+"Seckbach, Ost, Frankfurt am Main, Hessen, 60389, Deutschland",
+"administrative"
+],
+"Berger Marktstraße": null,
+"Marbachweg/Sozialzentrum": [
+8.6842396,
+50.1420265,
+"Marbachweg/Sozialzentrum, Marbachweg, Eckenheim, Nord-Ost, Frankfurt a",
+"bus_stop"
+],
+"Ludwig-Landmann-Straße": [
+8.6084486,
+50.1435152,
+"Ludwig-Landmann-Straße, Praunheim, Mitte-West, Frankfurt am Main, Hess",
+"secondary"
+],
+"Frankfurt-Rödelheim Bahnhof": [
+8.6070103,
+50.1247899,
+"Frankfurt-Rödelheim, Baruch-Baschwitz-Platz, Rödelheim, Mitte-West, Fr",
+"station"
+],
+"Frankfurt West Bahnhof": [
+8.638936,
+50.1194076,
+"Frankfurt (Main) West, Solmsstraße, City West, Kuhwaldsiedlung, Bocken",
+"station"
+],
+"Riedbad Bergen-Enkheim": [
+8.7643687,
+50.1515974,
+"Riedbad Bergen-Enkheim, Bachrain, Bergen, Bergen-Enkheim, Frankfurt am",
+"sports_centre"
+],
+"Messe Frankfurt": [
+8.6444501,
+50.1115781,
+"Messe Frankfurt, Westend Süd, Innenstadt 2, Frankfurt am Main, Hessen,",
+"exhibition_centre"
+],
+"Eschborn Süd": [
+8.5783053,
+50.133625,
+"Eschborn Süd, Stuttgarter Straße, Gewerbegebiet Süd, Eschborn, Main-Ta",
+"halt"
+],
+"Ostendstraße": [
+8.6970061,
+50.1125091,
+"Ostendstraße, Uhlandstraße, Ostend, Bornheim/Ostend, Frankfurt am Main",
+"station"
+],
+"Strassburger": [
+8.6202885,
+50.0766497,
+"Straßburger Straße, Niederrad, Süd, Frankfurt am Main, Hessen, 60528, ",
+"secondary"
+],
+"Enkheim": [
+8.7520837,
+50.1405109,
+"Hessen-Center, 26, Borsigallee, Enkheim, Bergen-Enkheim, Frankfurt am ",
+"mall"
+],
+"BergerMarkt": [
+8.7561778,
+50.1558282,
+"Marktstraße, Bergen, Bergen-Enkheim, Frankfurt am Main, Hessen, 60388,",
+"tertiary"
+],
+"NeuIsenburg": [
+8.6664224,
+50.0532798,
+"Neu-Isenburg, Bahnhofstraße, Westend, Neu-Isenburg, Landkreis Offenbac",
+"map"
+],
+"Goldstein": [
+8.6330468,
+50.0682137,
+"Frankfurt am Main Stadion, Flughafenstraße, Sachsenhausen Süd, Sachsen",
+"station"
+]
+}

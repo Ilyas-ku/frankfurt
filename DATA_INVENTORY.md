@@ -27,7 +27,7 @@
 | 17 | **Велоинфраструктура из OSM**: отдельные велодорожки, вдоль дорог, велополосы, Fahrradstraßen; км, км/км², км на 1000 жителей | 46 Stadtteile | OSM, дек 2026 (BBBike) | `data/mobility_bike_stadtteile.csv` | готово; 565 км. Стороны дороги считаются отдельно (до 2). Полнота разметки OSM не проверялась |
 | 18 | **Качество воздуха**: годовые средние NO₂ (12 точек), PM10 и PM2,5 (4 станции) | точки, привязаны к Stadtteil | 2025 | `data/environment/air_quality_stations_2025.csv` | готово, но покрыто только ~8 Stadtteile; для остальных нужна интерполяция или модель |
 | 19 | **Преступность (PKS)**: всего 113 603 случая, HZ 14 624 на 100 тыс.; Bahnhofsgebiet 10 129 | город; Bahnhofsgebiet | 2025 | `data/safety/crime_pks_2025.csv` | **по Stadtteile публично нет** |
-| 20 | **Mietspiegel 2026: Wohnlagenklasse адресов** (выборка основных жилых зданий) и ориентировочная Vergleichsmiete для 70 м² | 46 Stadtteile; адрес | Mietspiegel 2026 | `data/rent/rent_mietspiegel_stadtteile.csv`, `mietspiegel_lageklasse_sample.csv` | в процессе: промежуточная выборка, будет обновлено |
+| 20 | **Mietspiegel 2026: Wohnlagenklasse адресов** (выборка основных жилых зданий) и ориентировочная Vergleichsmiete для 70 м² | 46 Stadtteile; адрес | Mietspiegel 2026 | `data/rent/rent_mietspiegel_stadtteile.csv`, `mietspiegel_lageklasse_sample.csv` | готово: 5 418 адресов, у 5 339 есть класс; ~120 на Stadtteil (Flughafen без жилых адресов). Vergleichsmiete 70 м² от 9,02 €/м² (Bonames, Höchst и др.) до 13,92 (Westend-Süd) |
 
 ## 2. Привязка к измерениям скоринга и группам
 

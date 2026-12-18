@@ -29,6 +29,10 @@
 | 18b | **Народные датчики пыли** Sensor.Community (SDS011): годовые средние PM10 и PM2,5 за 2025 год | 28 датчиков в городе, 19 прошли проверку (≥75% дней), 16 Stadtteile | 2025 | `data/environment/pm_citizen_sensors_2025.csv` | готово, но не калиброваны: рядом с официальными станциями показывают на 27–32% меньше (2 пары). NO₂ не меряют |
 | 19 | **Преступность (PKS)**: всего 113 603 случая, HZ 14 624 на 100 тыс.; Bahnhofsgebiet 10 129 | город; Bahnhofsgebiet | 2025 | `data/safety/crime_pks_2025.csv` | **по Stadtteile публично нет** |
 | 20 | **Mietspiegel 2026: Wohnlagenklasse адресов** (выборка основных жилых зданий) и ориентировочная Vergleichsmiete для 70 м² | 46 Stadtteile; адрес | Mietspiegel 2026 | `data/rent/rent_mietspiegel_stadtteile.csv`, `mietspiegel_lageklasse_sample.csv` | готово: 5 418 адресов, у 5 339 есть класс; ~120 на Stadtteil (Flughafen без жилых адресов). Vergleichsmiete 70 м² от 9,02 €/м² (Bonames, Höchst и др.) до 13,92 (Westend-Süd) |
+| 21 | **Зелёные зоны ≥ 0,5 га из OSM** (1 595 участков: парки, сады, леса, заповедники, луга/газоны, кладбища, Kleingärten) и сводка по Stadtteile: гектары по типам, доля зелени, м² рекреационной зелени на жителя, **доля жилых домов в 300 м от зелени ≥ 0,5 га** (индикатор ВОЗ) | полигоны; 46 Stadtteile | OSM, дек 2026 | `data/environment/gruenflaechen_osm.geojson`, `gruen_stadtteile.csv` | готово. По городу 67,4% жилых домов в 300 м от парка/леса ≥ 0,5 га; меньше всего Oberrad 17,5%, Eschersheim 25,9%. «Рекреационная» = park, garden, recreation_ground, village_green, лес, заповедник; газоны и луга не считаются |
+| 22 | **Нагрев поверхности летом 2026** (Landsat 8/9, LST): средняя аномалия относительно медианы по городу за 7 безоблачных снимков 24.06–12.08.2026, средняя LST и снимок 25.06.2026; по Stadtteile — по площади и у жилых домов, доля домов в самых горячих 10% | растр 30 м (GeoTIFF); 46 Stadtteile | лето 2026 | `data/environment/lst_*.tif`, `hitze_stadtteile.csv` | готово. Пересчитано заново, результаты сессии «Деревья Франкфурта» лежат на ПК пользователя и здесь недоступны. Это температура поверхности, а не воздуха |
+| 23 | **Starkregen (ливни)**: городские Starkregengefahrenkarten 2021, глубина затопления для 3 сценариев (I: 45,6 мм/ч, раз в 30 лет; II: 56 мм/ч, раз в 100 лет; III: 96 мм/ч, реже) | растр 2 м (класс глубины, сценарий II); 46 Stadtteile | модель 2021 | `data/environment/starkregen_stadtteile.csv`, `starkregen_szII_tiefenklasse_2m.tif` | готово. Растр восстановлен из картинки WMS по цветам легенды (классы: 5–10, 10–30, 30–50, 50–100, > 100 см). Сценарий II: в городе 4,45% площади под водой ≥ 10 см |
+| 24 | **Речные паводки (HWRM, HLNUG)**: зоны затопления HQ10, HQ100, HQextrem (в городе: Main, Nidda, Liederbach, Sulzbach) с разделением «затапливается / за дамбой / за защитными сооружениями», плюс юридические Überschwemmungsgebiete HQ100 | полигоны; 46 Stadtteile | модели 2013–2016 (по атрибуту HERKUNFT) | `data/environment/hochwasser_hwrm.geojson`, `hochwasser_stadtteile.csv` | готово. Жилых домов в зоне прямого затопления: HQ100 — 884 (больше всего Unterliederbach 417, Nied 163, Höchst 95), HQextrem — 4 922 (Schwanheim 1 443, Nied 1 239) |
 
 ## 2. Привязка к измерениям скоринга и группам
 
@@ -40,9 +44,10 @@
 | Образование | 1 (детсады, школы по типам, вузы) | семьи с детьми, студенты |
 | Здоровье | 1 (врачи, стоматологи, аптеки, больницы) | пожилые, семьи |
 | Повседневные покупки | 1 (супермаркеты, часы работы) | все; пожилые и люди без машины особенно |
-| Зелень и отдых | 1 (парки, площадки, спорт), 11 (NDVI) | семьи, пожилые |
-| Тепловая нагрузка летом | 11 | пожилые, маленькие дети |
-| Воздух | 18 | дети, пожилые, хронически больные |
+| Зелень и отдых | 21, 1 (площадки, спорт), 11 (NDVI) | семьи, пожилые |
+| Тепловая нагрузка летом | 22, 11 | пожилые, маленькие дети |
+| Воздух | 18, 18b |
+| Риск затопления (ливни, реки) | 23, 24 | владельцы жилья, первые этажи и подвалы, пожилые | дети, пожилые, хронически больные |
 | Безопасность на дорогах | 10, 17 (велодорожки) | семьи с детьми, пешеходы, велосипедисты |
 | Социальная среда | 2 (SGB II), 3 (возраст), 16 (иностранцы, домохозяйства) | семьи; часто прокси для цен и статуса района |
 | Жилой фонд | 6 (возраст и высота зданий) | покупатели жилья; энергоэффективность косвенно |
@@ -53,12 +58,13 @@
 
 - **Аренда**: набор 20 даёт только относительную разницу по Wohnlage (Mietspiegel = существующие договоры, без рыночных asking rents). Цены покупки по Stadtteile нет.
 - **Шум** (Lärmkartierung, дороги, аэропорт, железная дорога) не собирался. Для Франкфурта с аэропортом это важно.
+- **Затопление на уровне здания**: наборы 23–24 дают долю площади и дома в зонах паводка, но высоту порогов и подвалов не знают.
 - **Воздух**: только 12 точек измерения, сплошного покрытия по районам нет.
 - **Преступность по районам**: Polizeipräsidium Frankfurt публикует PKS только по городу и Bahnhofsgebiet; в Statistikportal таблиц нет. Можно запросить у полиции или использовать прокси (ДТП, набор 10).
 - **Качество школ** и места в детсадах: есть только наличие объектов, без мощности.
 - **Наборы 8, 10 и 11** лежат вне этого окружения: на ПК пользователя, на сервере collector'а или в BigQuery. Чтобы включить их в модель, их нужно запушить в репозиторий.
 
-## 4. Внешние источники (наборы 16–20)
+## 4. Внешние источники (наборы 16–24)
 
 - 16: [Statistikportal Frankfurt](https://statistikportal.frankfurt.de/), таблицы «Bevölkerung/Kennzahlen» и «Bevölkerung/Demographische Zahlen Stadtbezirke».
 - 17: OSM ([BBBike-Extrakt Frankfurt](https://download.bbbike.org/osm/bbbike/Frankfurt/)), ODbL.
@@ -66,6 +72,11 @@
 - 18b: [archive.sensor.community](https://archive.sensor.community/), дневные файлы 2025; список датчиков — API data.sensor.community на 18.12.2026 (датчики, отключённые до этой даты, не вошли). waqi.info показывает в прямоугольнике вокруг города 60 неофициальных точек (из них 17 без текущих данных); их источник поточечно не проверялся.
 - 19: [PKS 2025 Jahrbuch, Polizeipräsidium Frankfurt](https://www.polizei.hessen.de/sites/polizei.hessen.de/files/2026-04/pks_2025_frankfurt_am_main-jahrbuch.pdf).
 - 20: [mietspiegelrechner-frankfurt.de](https://mietspiegelrechner-frankfurt.de/) (Mietspiegel 2026). Метод: случайная выборка до 120 основных жилых зданий с адресом на Stadtteil из набора 6, Wohnlagenklasse по адресу; Vergleichsmiete = Basisnettomiete 70 м² (9,02 €/м²) + средний Lagezuschlag. Другие Zu-/Abschläge (год постройки, оснащение) не учтены. Вес — здание, а не квартира.
+
+- 21: OSM (BBBike), жилые дома — набор 6 (`is_main` и известный класс возраста, 80 789 зданий).
+- 22: Landsat Collection 2 Level-2, канал ST_B10, через [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2); облака, тени и вода исключены по QA_PIXEL; пиксель учитывается, если чистый минимум на 4 снимках из 7.
+- 23: [Starkregengefahrenkarten (WMS) 2021, Umweltamt Frankfurt](https://www.offenedaten.frankfurt.de/dataset/starkregengefahrenkarten-wms-2021-frankfurt-am-main); сценарии — [Erläuterung](https://frankfurt.de/-/media/frankfurtde/frankfurt-themen/umwelt-und-gruen/umwelt-und-gruen-a-z/pdf/wasser/erlaeuterung-starkregengefahrenkarten.pdf). 1,9% площади города модель не рассматривала, они исключены из знаменателя.
+- 24: WFS HLNUG `inspire/gebiete_naturbedingter_risiken` ([geodienste-umwelt.hessen.de](https://geodienste-umwelt.hessen.de/arcgis/rest/services/inspire/gebiete_naturbedingter_risiken/MapServer)); значения KATEGORIE взяты из легенды сервиса. Свободное использование по условиям Geoportal Hessen.
 
 ## 5. Источники в репозиториях
 

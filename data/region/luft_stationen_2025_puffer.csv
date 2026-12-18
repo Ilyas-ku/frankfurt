@@ -1,0 +1,20 @@
+station,no2,pm10,pm25,pm10_tage_ueber_50,lon,lat,typ,koord_quelle,einheit_id,einheit
+Frankfurt Am Erlenbruch I,28.7,,,,8.732395742683876,50.130088955071955,Verkehr (Passivsammler),OSM Straßenmitte,FFM-33,Riederwald
+Frankfurt Am Erlenbruch II,31.6,,,,8.732395742683876,50.130088955071955,Verkehr (Passivsammler),OSM Straßenmitte,FFM-33,Riederwald
+Frankfurt Battonnstraße,29.5,,,,8.688874220404356,50.1125971143722,Verkehr (Passivsammler),OSM Straßenmitte,FFM-02,Innenstadt
+Frankfurt Friedberger Landstraße,27.1,19.4,10.6,2.0,8.6919,50.1246,Verkehr,UBA,FFM-07,Nordend-Ost
+Frankfurt Hochstraße,35.0,,,,8.676053914301074,50.1161832230266,Verkehr (Passivsammler),OSM Straßenmitte,FFM-02,Innenstadt
+Frankfurt-Höchst,26.5,16.1,10.1,0.0,8.5425,50.1018,Hintergrund,UBA,FFM-36,Höchst
+Frankfurt Kasinostraße,29.3,,,,8.549760443854934,50.102320341126884,Verkehr (Passivsammler),OSM Straßenmitte,FFM-36,Höchst
+Frankfurt Mainkai,27.5,,,,8.682772783847286,50.1090627599586,Verkehr (Passivsammler),OSM Straßenmitte,FFM-01,Altstadt
+Frankfurt Ost,19.3,16.1,10.9,1.0,8.7463,50.1253,Hintergrund,UBA,FFM-35,Fechenheim
+Frankfurt-Schwanheim,16.1,15.9,9.2,0.0,8.5763,50.0755,Hintergrund,UBA,FFM-18,Schwanheim
+Hanau,17.4,13.9,9.0,0.0,8.9216,50.1358,Hintergrund,UBA,06415000,Hanau
+Kleiner Feldberg,4.0,8.2,5.5,0.0,8.4461,50.2219,Hintergrund,UBA,06434003,Glashütten
+Offenbach Mainstraße,29.4,,,,8.76751549885931,50.10855867902705,Verkehr (Passivsammler),OSM Straßenmitte,06413000,Offenbach am Main
+Offenbach Untere Grenzstraße,25.5,19.5,10.6,7.0,8.7849,50.1015,Verkehr,UBA,06413000,Offenbach am Main
+Offenbach Untere Grenzstraße I,30.7,,,,8.78448286964338,50.102327725013524,Verkehr (Passivsammler),OSM Straßenmitte,06413000,Offenbach am Main
+Raunheim,19.5,14.6,9.7,0.0,8.4515,50.0103,Hintergrund,UBA,06433010,Raunheim
+Frankfurt-Lerchesberg,11.8,,,,,,?,keine (Einheit aus Stationsname),FFM-14,Sachsenhausen-Süd
+Frankfurt-Riederwald,15.9,,,,,,?,keine (Einheit aus Stationsname),FFM-33,Riederwald
+Rüsselsheim Rugby-Ring,25.1,,,,,,Verkehr (Passivsammler),keine (Einheit aus Stationsname),06433012,Rüsselsheim am Main

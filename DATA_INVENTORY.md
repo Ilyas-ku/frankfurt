@@ -76,9 +76,35 @@
 - 21: OSM (BBBike), жилые дома — набор 6 (`is_main` и известный класс возраста, 80 789 зданий).
 - 22: Landsat Collection 2 Level-2, канал ST_B10, через [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2); облака, тени и вода исключены по QA_PIXEL; пиксель учитывается, если чистый минимум на 4 снимках из 7.
 - 23: [Starkregengefahrenkarten (WMS) 2021, Umweltamt Frankfurt](https://www.offenedaten.frankfurt.de/dataset/starkregengefahrenkarten-wms-2021-frankfurt-am-main); сценарии — [Erläuterung](https://frankfurt.de/-/media/frankfurtde/frankfurt-themen/umwelt-und-gruen/umwelt-und-gruen-a-z/pdf/wasser/erlaeuterung-starkregengefahrenkarten.pdf). 1,9% площади города модель не рассматривала, они исключены из знаменателя.
+- R1–R10: [VG250, BKG](https://gdz.bkg.bund.de/); [Zensus 2022 Gitterdaten, Destatis](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html); OSM через [BBBike](https://download.bbbike.org/osm/bbbike/); HLNUG [Starkregenviewer](https://geodienste-umwelt.hessen.de/arcgis/rest/services/klima/starkregenviewer/MapServer); [BA-Statistik API Grundsicherung](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Service/API/API-GRUSI.html).
 - 24: WFS HLNUG `inspire/gebiete_naturbedingter_risiken` ([geodienste-umwelt.hessen.de](https://geodienste-umwelt.hessen.de/arcgis/rest/services/inspire/gebiete_naturbedingter_risiken/MapServer)); значения KATEGORIE взяты из легенды сервиса. Свободное использование по условиям Geoportal Hessen.
 
-## 5. Источники в репозиториях
+## 5. Регион: Франкфурт + 15 км (`data/region/`)
+
+**Территория.** Граница города (VG250, AGS 06412000) с буфером 15 км: 2 081 км², 82 Gemeinden (81 в Гессене и Майнц, у которого в буфер попадает 0,4%). **Единицы:** 46 Stadtteile Франкфурта (`FFM-xx`) и 81 Gemeinde, обрезанная по буферу (id = AGS), всего 127 (`einheiten.geojson`; поля `typ`, `kreis`, `anteil_im_puffer`, `flaeche_km2`). Население по Zensus 2022: 2,34 млн, из них Франкфурт 743 529.
+
+| # | Набор | Файл | Метод и оговорки |
+|---|---|---|---|
+| R1 | Единицы и границы | `einheiten.geojson` | VG250 (BKG) + Stadtteile из набора 4 |
+| R2 | **Zensus 2022, сетка 100 м**: жители, доля иностранцев, средний возраст, 5 возрастных классов, средняя Nettokaltmiete и число арендных квартир | `zensus2022_100m_puffer.csv.gz` (40 203 ячейки), `zensus2022_einheiten.csv` | данные на 15.05.2022. Ячейки с «–» засекречены, поэтому у каждого показателя есть колонка покрытия. Аренда взвешена по числу квартир. **Заменяет Mietspiegel за пределами города.** 12 ячеек (346 чел.) не попали ни в одну единицу |
+| R3 | Учреждения OSM, 30 категорий | `einrichtungen_osm_puffer.csv.gz` | правила категорий восстановлены по набору 1; во Франкфурте совпадают почти везде (парки 701 против 786, театры 64 против 63). Источник — склейка BBBike Frankfurt + Darmstadt + Mainz, покрывает 99,4% буфера |
+| R4 | Велоинфраструктура | `rad_einheiten.csv` | как набор 17; регион 1 723 км, Франкфурт 565 км. км на 1000 жителей только при ≥ 500 жителях |
+| R5 | Зелень ≥ 0,5 га и доступность | `gruenflaechen_osm_puffer.geojson` (11 964 участка), `gruen_erreichbarkeit_einheiten.csv` | доля **жителей** (Zensus-ячейки) в радиусе: зелень 300 м, супермаркет, аптека, врач, детсад 500 м, школа, станция 1000 м, площадка 300 м. Регион / Франкфурт / пригороды: зелень 60,8 / 67,3 / 57,8%; супермаркет 68,1 / 86,2 / 59,6%; станция 63,5 / 83,0 / 54,4%. **Краевой эффект:** объекты за пределами буфера не учтены, у внешних единиц доступность занижена |
+| R6 | Нагрев поверхности лето 2026 | `lst_*_puffer.tif` (30 м), `hitze_einheiten.csv` | те же 7 снимков Landsat. Аномалия считается **от медианы по Франкфурту** на каждом снимке. По площади и по жителям (окно 3×3 пикселя у ячеек Zensus), доля жителей в горячих 10% (порог +3,6 K). Без данных 0,52% площади. Холоднее всего Schmitten −3,5 K, жарче Weiterstadt +4,2 K |
+| R7 | Станции качества воздуха | `luft_stationen_2025_puffer.csv` | 19 точек: Франкфурт + Hanau, Kleiner Feldberg, Offenbach (3), Raunheim, Rüsselsheim. Станции Дармштадта и Висбадена вне буфера |
+| R7b | Народные датчики PM | `pm_citizen_sensors_2025_puffer.csv` | 93 датчика в буфере, 55 прошли проверку (≥ 75% дней, PM2,5 от 3 до 25), в 40 единицах (19 во Франкфурте). Медиана PM2,5 по прошедшим 5,7 мкг/м³. Не калиброваны, обычно ниже официальных станций. Один датчик (Rosbach, 41 мкг/м³) отброшен как неправдоподобный |
+| R8 | Речные паводки HWRM | `hochwasser_hwrm_puffer.geojson`, `hochwasser_einheiten.csv` | % площади и **оценка жителей** = жители ячейки × доля её площади в зоне. HQ100: регион ≈ 27 700, Франкфурт ≈ 9 500. **Майнц (RLP) не покрыт** (данные HLNUG только по Гессену) |
+| R9 | Starkregen-Hinweiskarte HLNUG | `starkregen_hinweis_einheiten.csv` | индекс 1–4 на ячейках ~1 км, взвешен по жителям; грубый (Франкфурт 3,93). Счёт зданий у путей стока есть только там, где HLNUG их считал: в 65 равнинных Gemeinden, включая Франкфурт, анализ не делали (`fliesspfad_bearbeitet`) |
+| R10 | Bürgergeld (SGB II) по Kreisen | `sgb2_kreise_2026.csv` | API статистики BA, ноябрь 2026 (оценка, окончательные значения через 3 месяца). **Только Kreise, по Gemeinden публично нет.** Квота = Regelleistungsberechtigte / жители до 65 лет по Zensus 2022, это **собственный расчёт**, не официальная квота BA. Ханау с 2026 г. — отдельный Kreis |
+
+**Что не расширено:**
+- Mietspiegel (набор 20) существует только для Франкфурта; в регионе вместо него Zensus-аренда (R2).
+- Детальная карта глубин Starkregen (набор 23) — только Франкфурт.
+- Преступность: таблицы PKS 2025 по Kreisen на bka.de найти не удалось (страницы отвечали 404 или по таймауту), в пресс-материалах полиции Гессена таблицы по Kreisen нет.
+- Транспорт (наборы 7–9), планирование (5), возраст зданий (6), ДТП (10) остались в исходных границах.
+- Шум не собран. Карты шума есть у HLNUG (`laerm/umgebungslaerm`).
+
+## 6. Источники в репозиториях
 
 - `Ilyas-ku/frankfurt` (этот репозиторий): набор 1.
 - `Ilyas-ku/germany_population`, ветка `claude/clever-wright-k2a99p`: наборы 2–5, 13; README в `social_benefits/` и `frankfurt_planning/`.

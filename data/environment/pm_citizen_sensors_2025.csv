@@ -1,0 +1,29 @@
+sensor_id,type,location_id,lon,lat,stadtteil,tage_2025,abdeckung,pm10_mittel,pm25_mittel,qualitaet,naechste_amtl_station,dist_km
+996,sds011,487,8.698,50.126,Nordend-Ost,362,0.99,3.7,1.8,"неправдоподобно низко (PM2,5 < 3)",Friedberger Landstr.,0.46
+1262,sds011,62267,8.704,50.112,Ostend,282,0.77,12.0,8.8,ok,Friedberger Landstr.,1.65
+8228,sds011,66117,8.71338817145,50.11796016442,Ostend,363,0.99,10.3,5.7,ok,Friedberger Landstr.,1.7
+10643,sds011,5370,8.626,50.132,Hausen,361,0.99,5.9,3.6,ok,Friedberger Landstr.,4.78
+11054,sds011,5580,8.702,50.106,Sachsenhausen-Nord,358,0.98,15.7,8.9,ok,Friedberger Landstr.,2.19
+11245,sds011,59870,8.58,50.106,Nied,357,0.98,9.7,7.5,ok,Höchst,2.72
+16173,sds011,14031,8.626,50.158,Praunheim,360,0.99,8.1,5.5,ok,Friedberger Landstr.,6.0
+17171,sds011,8701,8.756,50.15,Bergen-Enkheim,360,0.99,7.4,4.2,ok,Ost,2.83
+19891,sds011,10108,8.724,50.142,Seckbach,209,0.57,12.0,5.1,мало данных (<75% дней),Ost,2.45
+20828,sds011,10575,8.582,50.124,Sossenheim,357,0.98,15.7,7.6,ok,Höchst,3.75
+22176,sds011,92852,8.724,50.098,Oberrad,363,0.99,15.3,7.0,ok,Ost,3.43
+26341,sds011,14054,8.64,50.108,Gallus,188,0.52,4.7,1.8,мало данных (<75% дней),Friedberger Landstr.,4.14
+35110,sds011,21290,8.658,50.158,Eschersheim,120,0.33,13.4,8.0,мало данных (<75% дней),Friedberger Landstr.,4.44
+43760,sds011,29380,8.692,50.124,Nordend-Ost,320,0.88,13.3,7.2,ok,Friedberger Landstr.,0.07
+45322,sds011,31382,8.674,50.2,Nieder-Eschbach,281,0.77,15.7,7.1,ok,Friedberger Landstr.,8.48
+49738,sds011,53662,8.626,50.114,Bockenheim,359,0.98,27.2,7.8,ok,Friedberger Landstr.,4.86
+54845,sds011,53889,8.646,50.084,Niederrad,359,0.98,14.3,7.9,ok,Schwanheim,5.07
+65567,sds011,52211,8.682,50.154,Eckenheim,361,0.99,6.7,4.6,ok,Friedberger Landstr.,3.35
+75230,sds011,66116,8.71316125664,50.11784042596,Ostend,66,0.18,14.2,8.0,мало данных (<75% дней),Friedberger Landstr.,1.7
+76777,sds011,66115,8.71334146166,50.11765947929,Ostend,360,0.99,7.1,4.4,ok,Friedberger Landstr.,1.72
+76986,sds011,65922,8.598,50.086,Schwanheim,271,0.74,5.8,8.1,мало данных (<75% дней),Schwanheim,1.94
+77202,sds011,66327,8.498,50.096,Zeilsheim,285,0.78,9.8,4.4,ok,Höchst,3.25
+86825,sds011,77635,8.768,50.158,Bergen-Enkheim,357,0.98,8.9,5.1,ok,Ost,3.95
+91083,sds011,83433,8.576,50.084,Schwanheim,351,0.96,11.4,6.7,ok,Schwanheim,0.95
+92410,sds011,92876,8.636,50.176,Kalbach-Riedberg,77,0.21,9.2,4.9,мало данных (<75% дней),Friedberger Landstr.,6.97
+93241,sds011,85570,8.696,50.096,Sachsenhausen-Süd,279,0.76,8.6,5.0,ok,Friedberger Landstr.,3.19
+96653,sds011,89144,8.728,50.128,Riederwald,67,0.18,15.0,6.3,мало данных (<75% дней),Ost,1.34
+101936,sds011,95584,8.75031799078,50.15275435934,Bergen-Enkheim,0,0.0,,,нет данных за 2025,Ost,3.07

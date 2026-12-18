@@ -86,6 +86,32 @@ h += [Line2D([], [], ls='', marker='o', mfc=MUTED, mec='white', ms=10, label='а
 ax.legend(handles=h, loc='lower left', frameon=False, fontsize=8.5, title='NO₂, µg/m³', title_fontsize=9)
 fig.savefig(os.path.join(ROOT, 'maps', 'air_no2_2025.png'), dpi=200, bbox_inches='tight', facecolor='white'); plt.close(fig)
 
+# ---------- PM2.5: official stations + citizen sensors ----------
+PB = [(5, '#84b9f3', '< 5 (рекомендация ВОЗ)'), (7.5, '#338ced', '5–7,5'), (10, '#1b64be', '7,5–10'), (99, '#0e3d7e', '≥ 10 (предел ЕС с 2030)')]
+pcol = lambda v: next(c for lim, c, _ in PB if v < lim)
+fig, ax = base('Франкфурт: PM2,5, среднее за 2025 год, µg/m³',
+               'Круги — официальные станции HLNUG (4). Треугольники — народные датчики Sensor.Community (19 из 28 прошли проверку).\n'
+               'Рядом с официальными станциями народные датчики (SDS011) показали на 27–32% меньше (2 пары): сравнивать значения напрямую нельзя.')
+cs = list(csv.DictReader(open(D('environment', 'pm_citizen_sensors_2025.csv'))))
+for r in cs:
+    if r['qualitaet'] != 'ok': continue
+    x, y = tr(float(r['lon']), float(r['lat'])); v = float(r['pm25_mittel'])
+    ax.scatter(x, y, s=70, marker='^', c=pcol(v), edgecolors='white', linewidths=1.2, zorder=5)
+for r in rows:
+    if not r['pm25_jahresmittel_ugm3']: continue
+    x, y = tr(float(r['lon']), float(r['lat'])); v = float(r['pm25_jahresmittel_ugm3'])
+    ax.scatter(x, y, s=190, marker='o', c=pcol(v), edgecolors='white', linewidths=1.8, zorder=6)
+    nm = r['station'].replace('Frankfurt', '').strip(' -').replace('Friedberger Landstraße', 'Friedberger Landstr.')
+    dx, ha = (-350, 'right') if 'Friedberger' in nm else (350, 'left')
+    label(ax, x, y, nm + '\n' + f'{v:.1f}'.replace('.', ','), dx, 300, ha, fontsize=8.5, weight='bold')
+h = [Patch(fc=c, ec='none', label=l) for _, c, l in PB]
+h += [Line2D([], [], ls='', marker='o', mfc=MUTED, mec='white', ms=11, label='официальная станция HLNUG'),
+      Line2D([], [], ls='', marker='^', mfc=MUTED, mec='white', ms=9, label='народный датчик (≥ 75% дней, значения правдоподобны)')]
+ax.legend(handles=h, loc='lower left', frameon=False, fontsize=8.5, title='PM2,5, µg/m³', title_fontsize=9)
+fig.text(0.04, 0.03, 'Источники: HLNUG 2025; archive.sensor.community (дневные файлы 2025, среднее по дням). Значения датчиков не калиброваны, '
+         'влажность не учтена.', fontsize=7.5, color=MUTED)
+fig.savefig(os.path.join(ROOT, 'maps', 'air_pm25_2025.png'), dpi=200, bbox_inches='tight', facecolor='white'); plt.close(fig)
+
 # ---------- Crime (PKS 2025) ----------
 fig, ax = base('Франкфурт: преступность 2025 — что есть в открытых данных',
                'Полиция не публикует число преступлений по Stadtteile. Всего в городе 113 603 случая (14 624 на 100 тыс. жителей).\n'

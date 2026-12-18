@@ -63,7 +63,7 @@
 - 16: [Statistikportal Frankfurt](https://statistikportal.frankfurt.de/), таблицы «Bevölkerung/Kennzahlen» и «Bevölkerung/Demographische Zahlen Stadtbezirke».
 - 17: OSM ([BBBike-Extrakt Frankfurt](https://download.bbbike.org/osm/bbbike/Frankfurt/)), ODbL.
 - 18: [HLNUG, Tabelle Grenzwerte NO₂ und Feinstaub 2025](https://www.hlnug.de/fileadmin/dokumente/presse/2026/HLNUG-Tabelle_Grenzwerte_fuer_Stickstoffdioxid_und_Feinstaub_im_Jahr_2025.pdf); координаты 4 станций — UBA Air Data API; Passivsammler — середина улицы по OSM.
-- 18b: [archive.sensor.community](https://archive.sensor.community/), дневные файлы 2025; список датчиков — API data.sensor.community на 17.12.2026 (датчики, отключённые до этой даты, не вошли). Это та же категория датчиков, что показывает waqi.info.
+- 18b: [archive.sensor.community](https://archive.sensor.community/), дневные файлы 2025; список датчиков — API data.sensor.community на 18.12.2026 (датчики, отключённые до этой даты, не вошли). waqi.info показывает в границах города 60 неофициальных точек; их источник поточечно не проверялся.
 - 19: [PKS 2025 Jahrbuch, Polizeipräsidium Frankfurt](https://www.polizei.hessen.de/sites/polizei.hessen.de/files/2026-04/pks_2025_frankfurt_am_main-jahrbuch.pdf).
 - 20: [mietspiegelrechner-frankfurt.de](https://mietspiegelrechner-frankfurt.de/) (Mietspiegel 2026). Метод: случайная выборка до 120 основных жилых зданий с адресом на Stadtteil из набора 6, Wohnlagenklasse по адресу; Vergleichsmiete = Basisnettomiete 70 м² (9,02 €/м²) + средний Lagezuschlag. Другие Zu-/Abschläge (год постройки, оснащение) не учтены. Вес — здание, а не квартира.
 

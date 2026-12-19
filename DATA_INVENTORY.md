@@ -153,7 +153,7 @@
   - `graph_rad` (1 338 426 рёбер): `zeit_rad_s` — время на велосипеде с учётом уклона; у пути туда и обратно разное время, поэтому это две строки.
   - Геометрия — прямая между перекрёстками (короче реальной дороги); настоящая длина — `laenge_m`. Для QGIS поля `v_*_qgis_kmh` = длина прямой / время, поэтому «самый быстрый путь» по ним даёт точно `zeit_*_s`.
   - `hauptnetz = 1` — ребро в основной связной сети (98,5% / 98,7%); от изолированных кусков маршрут может не найтись.
-  - QGIS: Processing → Network analysis → Shortest path (point to point); слой `graph_auto` или `graph_rad`, Path type = Fastest, Speed field = `v_frei_qgis_kmh` / `v_frueh_qgis_kmh` / `v_rad_qgis_kmh`, **Default direction = Forward direction** (иначе односторонние улицы станут двусторонними), Topology tolerance = 0,1. Результат — поле `cost` в часах. Подход от точки до дороги не учитывается (в R12 он считался по прямой × 1,3 со скоростью 15/20 км/ч).
+  - QGIS: Processing → Network analysis → Shortest path (point to point); слой `graph_auto` или `graph_rad`, Path type = Fastest, Speed field = `v_frei_qgis_kmh` / `v_frueh_qgis_kmh` / `v_rad_qgis_kmh`, **Default direction = Forward direction** (иначе односторонние улицы станут двусторонними), Topology tolerance = 0,1. Результат — поле `cost` (время; единицы я в QGIS не проверял — сверь на коротком маршруте с суммой `zeit_*_s` его рёбер). Подход от точки до дороги не учитывается (в R12 он считался по прямой × 1,3 со скоростью 15/20 км/ч).
 
 
 ## 7. Источники в репозиториях

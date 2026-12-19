@@ -76,7 +76,7 @@
 - 21: OSM (BBBike), жилые дома — набор 6 (`is_main` и известный класс возраста, 80 789 зданий).
 - 22: Landsat Collection 2 Level-2, канал ST_B10, через [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2); облака, тени и вода исключены по QA_PIXEL; пиксель учитывается, если чистый минимум на 4 снимках из 7.
 - 23: [Starkregengefahrenkarten (WMS) 2021, Umweltamt Frankfurt](https://www.offenedaten.frankfurt.de/dataset/starkregengefahrenkarten-wms-2021-frankfurt-am-main); сценарии — [Erläuterung](https://frankfurt.de/-/media/frankfurtde/frankfurt-themen/umwelt-und-gruen/umwelt-und-gruen-a-z/pdf/wasser/erlaeuterung-starkregengefahrenkarten.pdf). 1,9% площади города модель не рассматривала, они исключены из знаменателя.
-- R1–R11: [VG250, BKG](https://gdz.bkg.bund.de/); [Zensus 2022 Gitterdaten, Destatis](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html); OSM через [BBBike](https://download.bbbike.org/osm/bbbike/); HLNUG [Starkregenviewer](https://geodienste-umwelt.hessen.de/arcgis/rest/services/klima/starkregenviewer/MapServer); [BA-Statistik API Grundsicherung](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Service/API/API-GRUSI.html); GTFS — DELFI через [gtfs.de](https://gtfs.de/) (CC BY-SA 4.0), подготовлено в `Ilyas-ku/rhein-main-transit-reach`.
+- R1–R13: [VG250, BKG](https://gdz.bkg.bund.de/); [Zensus 2022 Gitterdaten, Destatis](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html); OSM через [BBBike](https://download.bbbike.org/osm/bbbike/); HLNUG [Starkregenviewer](https://geodienste-umwelt.hessen.de/arcgis/rest/services/klima/starkregenviewer/MapServer); [BA-Statistik API Grundsicherung](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Service/API/API-GRUSI.html); GTFS — DELFI через [gtfs.de](https://gtfs.de/) (CC BY-SA 4.0), подготовлено в `Ilyas-ku/rhein-main-transit-reach`. R12: [TomTom Traffic Index 2025, Frankfurt am Main](https://www.tomtom.com/traffic-index/city/frankfurt-am-main/) — только три сводных показателя для часа пик (раздел 5.1); [GEM-15, Google](https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1) (CC BY 4.0, «This dataset is produced by Google»), скачан из открытого бакета `gs://climate-and-sustainability/gem-15_v1.1.0`; [Copernicus DEM GLO-30](https://planetarycomputer.microsoft.com/dataset/cop-dem-glo-30). R13: [WFS BORIS Hessen 2024](https://www.gds.hessen.de/wfs2/boris/cgi-bin/brw/2024/wfs?SERVICE=WFS&REQUEST=GetCapabilities) (HVBG).
 - 24: WFS HLNUG `inspire/gebiete_naturbedingter_risiken` ([geodienste-umwelt.hessen.de](https://geodienste-umwelt.hessen.de/arcgis/rest/services/inspire/gebiete_naturbedingter_risiken/MapServer)); значения KATEGORIE взяты из легенды сервиса. Свободное использование по условиям Geoportal Hessen.
 
 ## 5. Регион: Франкфурт + 15 км (`data/region/`)
@@ -97,6 +97,8 @@
 | R9 | Starkregen-Hinweiskarte HLNUG | `starkregen_hinweis_einheiten.csv` | индекс 1–4 на ячейках ~1 км, взвешен по жителям; грубый (Франкфурт 3,93). Счёт зданий у путей стока есть только там, где HLNUG их считал: в 65 равнинных Gemeinden, включая Франкфурт, анализ не делали (`fliesspfad_bearbeitet`) |
 | R10 | Bürgergeld (SGB II) по Kreisen | `sgb2_kreise_2026.csv` | API статистики BA, ноябрь 2026 (оценка, окончательные значения через 3 месяца). **Только Kreise, по Gemeinden публично нет.** Квота = Regelleistungsberechtigte / жители до 65 лет по Zensus 2022, это **собственный расчёт**, не официальная квота BA. Ханау с 2026 г. — отдельный Kreis |
 | R11 | **Доступность ÖPNV** (по ячейкам ~200 м и по единицам, взвешено по жителям Zensus): (а) время «от двери до двери» до Frankfurt Hauptwache с прибытием к 08:00…09:00 (среднее по 7 моментам через 10 мин), по расписанию и на уровне «9 из 10 дней» с учётом реальных задержек; (б) сколько жителей региона достижимо за 30 и 45 мин при выезде в 07:30/08:00/08:30; (в) рейсов в час в радиусе 500 м (07–19 ч, все виды транспорта); (г) расстояние до ближайшей остановки | `oepnv_raster_puffer.csv.gz` (14 146 ячеек), `oepnv_einheiten.csv` | алгоритм и данные из `Ilyas-ku/rhein-main-transit-reach`, перенесены на Python: расписание буднего дня 20.10.2026 (GTFS DELFI), задержки собственного collector'а с 24.09.2026, пешком 4,8 км/ч × 1,3, до 1 км до остановки, пересадка ≤ 400 м + 2 мин. Время до Hauptwache **включает ожидание до фиксированного времени прибытия**. Средние по жителям, Франкфурт / пригороды: до Hauptwache 23,9 / 55,4 мин (с задержками 31,4 / 69,0), достижимо за 45 мин 638 / 177 тыс. жителей, рейсов в час рядом 49 / 14. **Граница:** расписание обрезано прямоугольником 49,85–50,35° N, 8,2–9,0° E. Около 8 200 жителей буфера вне его (почти все в Bad Nauheim) остались без значений; у единиц на краю недоучтены поездки наружу, а жители за пределами прямоугольника в «достижимых» не считаются |
+| R12 | **Доступность на велосипеде и машине** (те же ячейки ~200 м и единицы, что в R11): время до Frankfurt Hauptwache; сколько жителей можно достичь за 15 и 30 мин. Машина в двух вариантах: без пробок и в утренний час пик (8 ч) | `rad_auto_raster_puffer.csv.gz`, `rad_auto_einheiten.csv` | Граф дорог OSM (BBBike), Dijkstra. **Велосипед:** базовая скорость по типу пути (велодорожка 17 км/ч, обычная улица 15, магистраль без велоинфраструктуры 14, грунт 11, пешеходная зона с разрешением 10). Поправка на уклон по рельефу **Google GEM-15 DTM 15 м** (голая земля, CC BY 4.0, покрывает 99,2% буфера; пробелы заполнены Copernicus DEM 30 м): +5% уклона ≈ −30% скорости, спуск до +30%. **Машина без пробок:** maxspeed из OSM или скорость по классу дороги; на улицах ≤ 50 км/ч ×0,85 (светофоры). **Утренний час пик:** время без пробок × 1,651 в городе Франкфурт, за городом надбавка убывает с расстоянием; уровень пробок задан только допущениями, без пространственных данных о трафике — подробно в разделе 5.1. Время на поиск парковки не учтено. Средние по жителям, Франкфурт / пригороды: до Hauptwache на велосипеде 21 / 76 мин, на машине 10 / 21 мин без пробок и 15,8 / 33,7 мин в час пик (ÖPNV из R11: 24 / 55). |
+| R13 | **Bodenrichtwerte** (нормативная стоимость земли, €/м²), Stichtag 01.01.2024: 5 776 зон в буфере; на единицу — медиана, среднее, P10/P90 для **жилого и смешанного Bauland** (Entwicklungszustand B; Nutzung W, WA, WR, WS, WB, M, MI, MD, MK, MU) по жителям Zensus (ячейка 100 м → зона, W-зоны в приоритете при наложении) и медиана Gewerbe-Bauland (G, GE, GI, GB) по площади | `bodenrichtwerte_2024_puffer.geojson`, `bodenrichtwerte_einheiten.csv` | WFS BORIS Hessen (`brw/2024/wfs`), лицензия: использование без ограничений. 92,6% жителей буфера попали в жилую/смешанную зону. Медиана по жителям: Франкфурт 1 500 €/м², пригороды 725; максимум Westend-Süd 8 500, минимум Usingen 190. **Оговорки:** значения не приведены к единой GFZ (во Франкфурте многие зоны W привязаны к wertrelevante GFZ, у 21% W-зон она указана), поэтому прямое сравнение Франкфурта с пригородами завышает разницу; Bodenrichtwert — это цена земли, а не жилья. Новее (01.01.2026) у Франкфурта есть только WMS-картинка (`geowebdienste.frankfurt.de/BRW2026`), векторных данных нет. **Майнц (RLP) не покрыт.** |
 
 **Что не расширено:**
 - Mietspiegel (набор 20) существует только для Франкфурта; в регионе вместо него Zensus-аренда (R2).
@@ -105,7 +107,49 @@
 - Транспорт: задержки по остановкам (8) и Rhein-Main Pulse (9) не пересчитывались; доступность по региону — R11. Планирование (5), возраст зданий (6), ДТП (10) остались в исходных границах.
 - Шум не собран. Карты шума есть у HLNUG (`laerm/umgebungslaerm`).
 
-## 6. Источники в репозиториях
+### 5.1. Машина в утренний час пик: все допущения (R12)
+
+Колонки `*_auto_frueh` и `stau_zuschlag_hauptwache_pct` в `rad_auto_raster_puffer.csv.gz` и `rad_auto_einheiten.csv` (в GeoPackage — слои `region_einheiten` и `region_mobilitaet_raster`) посчитаны **только по допущениям ниже**. Данных о пробках на конкретных улицах в расчёте нет. Скрипты: `scripts/graph_build_car.py` (граф), `scripts/rad_auto_region.py` (доступность).
+
+**Входные числа** — три сводных показателя по Франкфурту за 2025 год из публичного отчёта [TomTom Traffic Index 2025, Frankfurt am Main](https://www.tomtom.com/traffic-index/city/frankfurt-am-main/) (вкладка City):
+- в среднем за сутки 10 км проезжаются за 29 мин 33 с → средняя скорость 10 / 0,4925 ч = **20,3 км/ч**;
+- средний за сутки уровень пробок **42,3%**;
+- средняя скорость в час пик **17,5 км/ч**.
+
+**Шаг 1. Что значит «уровень пробок».** Допущение D1: уровень пробок c — это сколько процентов времени добавляется к поездке без пробок: t = t_без_пробок × (1 + c/100). Отсюда:
+- скорость без пробок = 20,3 × 1,423 = **28,9 км/ч**;
+- уровень пробок в час пик = 28,9 / 17,5 − 1 = **65,1%** (множитель времени 1,651).
+
+**Шаг 2. Где действует это число.**
+- D2. Показатели относятся ко всей территории города Франкфурт в официальной границе (BKG VG250, AGS 06412000).
+- D3. Внутри границы уровень пробок одинаков везде: **65,1% на всех дорогах**, от жилых улиц до автобанов. Сводные показатели не говорят, где пробки сильнее, поэтому выбран самый простой вариант — равномерно. Следствие: магистрали и автобаны в городе в час пик тоже замедляются в 1,651 раза.
+- D4. Принадлежность к городу определяется по середине каждого отрезка дороги OSM. Граница упрощена с точностью 20 м. Внутри города 10,6% отрезков графа.
+
+**Шаг 3. Пригороды (данных нет совсем).**
+- D5. От границы города наружу пробки убывают **линейно**: c(d) = 65,1 × (1 − 0,5 × min(d, 15) / 15), где d — кратчайшее расстояние от середины отрезка до границы города, км. На границе 65,1%, в 5 км — 54,3%, в 10 км — 43,4%, в 15 км и дальше — **32,6%** (половина городского значения).
+- D6. Почему так: в пригородах пробок обычно меньше, но в утренний час пик они не исчезают — потоки идут в город. «Половина на 15 км» — круглое число, ничем не подтверждённое. Убывание одинаково для всех классов дорог и всех направлений.
+
+**Шаг 4. Как это попадает в маршрут.**
+- D7. Время без пробок: maxspeed из OSM, иначе скорость по классу дороги (автобан 120, trunk 90, primary 60, secondary 55, tertiary 50, unclassified 45, жилая улица 30, living street 10, service 15, съезды 35–60 км/ч); на дорогах ≤ 50 км/ч × 0,85 — задержки на перекрёстках и светофорах.
+- D8. Время в час пик = время без пробок × (1 + c/100) для каждого отрезка, в обоих направлениях одинаково. «Час пик» = утро, около 8 ч; утро и вечер не различаются.
+- D9. Маршрут выбирается как самый быстрый с учётом этих времён (Dijkstra). Пробки статичны: не зависят от времени выезда, не накапливаются, водитель знает их заранее.
+- D10. Путь от центра ячейки до ближайшей дороги и от дороги до цели: расстояние по прямой × 1,3 со скоростью 20 км/ч, без надбавки за пробки. Привязка только к дорогам, где скорость без пробок < 75 км/ч (на автобан нельзя «сесть» в любой точке).
+- D11. Не учтены: поиск парковки и путь от парковки, светофорные циклы отдельно, ДТП и стройки, погода, дни недели и сезоны.
+
+**Чего эти допущения не дают.** Они не различают улицы внутри города и не знают, где реально стоят пробки за городом. Время до центра в основном определяется множителем 1,651 на последних километрах в городе, поэтому оно устойчивее, чем число жителей в радиусе 30 мин: там важна загруженность каждой дороги, а она задана грубо.
+
+**Результат** (средние по жителям, Франкфурт / пригороды): до Hauptwache 15,8 / 33,7 мин в час пик против 9,7 / 21,2 мин без пробок; жителей в пределах 30 мин — 1,30 / 0,84 млн.
+
+## 6. Выгрузка в GeoPackage (`export/`)
+
+Собирается скриптом `scripts/export_gpkg.py` из файлов `data/`.
+
+- `frankfurt_region_vektor.gpkg` (74 МБ): 29 слоёв и таблиц. Список с описаниями — в таблице `_layer_uebersicht` внутри файла.
+  - `region_*` — Франкфурт + 15 км. `region_einheiten`: 127 единиц со всеми показателями (Zensus, вело, зелень и доступность, жара, паводки, Starkregen, ÖPNV, велосипед и машина, Bodenrichtwerte). `region_mobilitaet_raster`: ячейки ~200 м с ÖPNV, велосипедом и машиной. `region_zensus2022_100m` в EPSG:3035, остальные слои в EPSG:4326.
+  - `ffm_*` — данные только по Франкфурту: Stadtteile и Stadtbezirke с показателями, исходные таблицы Statistikportal, Mietspiegel-адреса, планирование, учреждения из набора 1.
+- `frankfurt_region_raster.gpkg` (29 МБ): LST лета 2026 (аномалия, среднее, 25.06) по буферу, 30 м; Starkregen, сценарий II, классы глубины, 2 м (только Франкфурт). Nodata: −9999 для LST, 255 для Starkregen. Значения сверены с исходными GeoTIFF.
+
+## 7. Источники в репозиториях
 
 - `Ilyas-ku/frankfurt` (этот репозиторий): набор 1.
 - `Ilyas-ku/germany_population`, ветка `claude/clever-wright-k2a99p`: наборы 2–5, 13; README в `social_benefits/` и `frankfurt_planning/`.

@@ -1,0 +1,124 @@
+einheit_id,name,typ,einwohner,anteil_ew_mit_brw_pct,brw_wohn_ew_median,brw_wohn_ew_mittel,brw_wohn_p10,brw_wohn_p90,brw_gewerbe_flaeche_median
+06411000,Darmstadt,Gemeinde,34189,89.1,850.0,795.0,600.0,900.0,250.0
+06413000,Offenbach am Main,Gemeinde,129544,95.2,1000.0,938.0,750.0,1125.0,235.0
+06414000,Wiesbaden,Gemeinde,61661,89.0,950.0,996.0,750.0,1250.0,210.0
+06415000,Hanau,Gemeinde,93674,94.0,390.0,406.0,320.0,460.0,120.0
+06432005,Eppertshausen,Gemeinde,222,97.7,600.0,566.0,320.0,600.0,115.0
+06432006,Erzhausen,Gemeinde,7841,94.8,650.0,680.0,650.0,750.0,200.0
+06432008,Griesheim,Gemeinde,5,100.0,520.0,520.0,520.0,520.0,
+06432012,Messel,Gemeinde,3592,95.2,525.0,494.0,470.0,525.0,75.0
+06432023,Weiterstadt,Gemeinde,26325,93.2,650.0,638.0,500.0,725.0,240.0
+06433002,Bischofsheim,Gemeinde,12839,97.9,675.0,633.0,575.0,725.0,170.0
+06433003,Büttelborn,Gemeinde,14577,95.2,600.0,622.0,470.0,950.0,200.0
+06433005,Ginsheim-Gustavsburg,Gemeinde,15890,96.8,725.0,722.0,675.0,825.0,150.0
+06433006,Groß-Gerau,Gemeinde,20017,92.8,650.0,620.0,420.0,750.0,220.0
+06433007,Kelsterbach,Gemeinde,15809,92.3,775.0,826.0,775.0,975.0,290.0
+06433008,Mörfelden-Walldorf,Gemeinde,31747,94.6,850.0,839.0,775.0,925.0,290.0
+06433009,Nauheim,Gemeinde,10472,95.4,650.0,639.0,525.0,750.0,190.0
+06433010,Raunheim,Gemeinde,14900,97.7,575.0,550.0,500.0,650.0,280.0
+06433012,Rüsselsheim am Main,Gemeinde,64568,91.9,550.0,573.0,490.0,700.0,130.0
+06433014,Trebur,Gemeinde,8351,93.9,525.0,540.0,460.0,650.0,150.0
+06434001,Bad Homburg v.d.Höhe,Gemeinde,54721,92.7,1100.0,1213.0,900.0,1700.0,350.0
+06434002,Friedrichsdorf,Gemeinde,25499,89.1,790.0,807.0,600.0,920.0,180.0
+06434003,Glashütten,Gemeinde,4851,90.8,380.0,348.0,250.0,440.0,130.0
+06434005,Königstein im Taunus,Gemeinde,16755,91.3,1000.0,964.0,700.0,1210.0,280.0
+06434006,Kronberg im Taunus,Gemeinde,18232,82.8,930.0,948.0,770.0,1100.0,380.0
+06434007,Neu-Anspach,Gemeinde,11655,91.6,450.0,434.0,360.0,460.0,90.0
+06434008,Oberursel (Taunus),Gemeinde,46136,91.7,1150.0,1189.0,875.0,1450.0,250.0
+06434009,Schmitten im Taunus,Gemeinde,6024,85.9,230.0,249.0,170.0,390.0,65.0
+06434010,Steinbach (Taunus),Gemeinde,10829,90.6,670.0,658.0,630.0,670.0,250.0
+06434011,Usingen,Gemeinde,134,69.4,190.0,190.0,190.0,190.0,
+06434012,Wehrheim,Gemeinde,9319,88.8,430.0,365.0,190.0,450.0,90.0
+06435006,Bruchköbel,Gemeinde,20327,92.7,310.0,311.0,250.0,350.0,110.0
+06435007,Erlensee,Gemeinde,15293,94.0,320.0,298.0,210.0,350.0,80.0
+06435011,Großkrotzenburg,Gemeinde,4101,88.2,310.0,309.0,290.0,320.0,75.0
+06435013,Hammersbach,Gemeinde,2061,86.5,210.0,211.0,180.0,250.0,
+06435019,Maintal,Gemeinde,38658,93.0,460.0,460.0,370.0,525.0,130.0
+06435020,Neuberg,Gemeinde,5163,93.1,240.0,250.0,220.0,290.0,85.0
+06435021,Nidderau,Gemeinde,20042,88.6,340.0,337.0,230.0,430.0,90.0
+06435022,Niederdorfelden,Gemeinde,3757,82.7,470.0,460.0,300.0,525.0,100.0
+06435023,Rodenbach,Gemeinde,11,0.0,,,,,85.0
+06435026,Schöneck,Gemeinde,11532,92.1,360.0,346.0,260.0,380.0,70.0
+06436001,Bad Soden am Taunus,Gemeinde,23034,92.5,1020.0,1001.0,710.0,1300.0,340.0
+06436002,Eppstein,Gemeinde,13326,86.0,480.0,486.0,400.0,580.0,160.0
+06436003,Eschborn,Gemeinde,22547,91.2,880.0,883.0,820.0,1000.0,510.0
+06436004,Flörsheim am Main,Gemeinde,21349,92.2,480.0,455.0,410.0,500.0,120.0
+06436005,Hattersheim am Main,Gemeinde,27951,91.9,570.0,551.0,440.0,630.0,180.0
+06436006,Hochheim am Main,Gemeinde,18177,93.1,720.0,699.0,500.0,790.0,180.0
+06436007,Hofheim am Taunus,Gemeinde,38893,91.8,790.0,847.0,560.0,1300.0,190.0
+06436008,Kelkheim (Taunus),Gemeinde,28333,92.9,770.0,757.0,630.0,930.0,310.0
+06436009,Kriftel,Gemeinde,11211,92.6,750.0,762.0,730.0,840.0,280.0
+06436010,Liederbach am Taunus,Gemeinde,8705,93.4,730.0,736.0,700.0,800.0,370.0
+06436011,Schwalbach am Taunus,Gemeinde,14492,94.8,780.0,785.0,670.0,990.0,280.0
+06436012,Sulzbach (Taunus),Gemeinde,8836,90.9,820.0,827.0,770.0,900.0,245.0
+06438001,Dietzenbach,Gemeinde,35186,89.6,575.0,557.0,490.0,675.0,155.0
+06438002,Dreieich,Gemeinde,41584,92.5,925.0,976.0,825.0,1250.0,270.0
+06438003,Egelsbach,Gemeinde,11177,93.8,925.0,933.0,800.0,1025.0,290.0
+06438004,Hainburg,Gemeinde,14263,91.5,550.0,496.0,420.0,550.0,155.0
+06438005,Heusenstamm,Gemeinde,18928,94.7,875.0,897.0,750.0,1050.0,220.0
+06438006,Langen (Hessen),Gemeinde,36866,95.6,1000.0,997.0,950.0,1075.0,300.0
+06438008,Mühlheim am Main,Gemeinde,28650,93.4,725.0,696.0,600.0,775.0,180.0
+06438009,Neu-Isenburg,Gemeinde,35922,93.9,1050.0,1078.0,875.0,1300.0,340.0
+06438010,Obertshausen,Gemeinde,24793,95.9,750.0,724.0,700.0,775.0,220.0
+06438011,Rodgau,Gemeinde,44553,95.3,650.0,640.0,550.0,700.0,185.0
+06438012,Rödermark,Gemeinde,28496,93.9,675.0,673.0,625.0,750.0,175.0
+06438013,Seligenstadt,Gemeinde,6842,91.5,650.0,695.0,575.0,875.0,160.0
+06439008,Idstein,Gemeinde,705,77.6,220.0,225.0,190.0,250.0,100.0
+06439011,Niedernhausen,Gemeinde,11291,88.5,460.0,427.0,360.0,510.0,120.0
+06440001,Altenstadt,Gemeinde,1366,84.2,230.0,212.0,165.0,240.0,65.0
+06440002,Bad Nauheim,Gemeinde,7879,88.8,500.0,488.0,310.0,575.0,100.0
+06440003,Bad Vilbel,Gemeinde,34928,89.7,930.0,866.0,530.0,1200.0,275.0
+06440007,Florstadt,Gemeinde,3704,93.3,200.0,195.0,130.0,245.0,60.0
+06440008,Friedberg (Hessen),Gemeinde,27758,88.8,380.0,377.0,245.0,500.0,120.0
+06440012,Karben,Gemeinde,22362,91.4,390.0,381.0,280.0,470.0,150.0
+06440017,Niddatal,Gemeinde,9928,89.5,290.0,236.0,120.0,310.0,140.0
+06440018,Ober-Mörlen,Gemeinde,45,0.0,,,,,85.0
+06440021,Reichelsheim (Wetterau),Gemeinde,22,0.0,,,,,
+06440023,Rosbach v.d.Höhe,Gemeinde,12956,90.8,380.0,363.0,230.0,480.0,150.0
+06440025,Wöllstadt,Gemeinde,6534,90.8,290.0,276.0,210.0,330.0,80.0
+FFM-01,Altstadt,Stadtteil Frankfurt,4181,96.9,4600.0,5510.0,3000.0,8000.0,
+FFM-02,Innenstadt,Stadtteil Frankfurt,7080,90.9,3900.0,6644.0,2400.0,17000.0,2400.0
+FFM-03,Bahnhofsviertel,Stadtteil Frankfurt,3285,98.6,2600.0,3319.0,1900.0,4300.0,
+FFM-04,Westend-Süd,Stadtteil Frankfurt,19269,99.2,8500.0,8101.0,6300.0,8500.0,530.0
+FFM-05,Westend-Nord,Stadtteil Frankfurt,10091,93.4,2300.0,3549.0,940.0,8000.0,480.0
+FFM-06,Nordend-West,Stadtteil Frankfurt,31303,97.3,6500.0,5412.0,1500.0,6500.0,310.0
+FFM-07,Nordend-Ost,Stadtteil Frankfurt,22585,97.4,5500.0,5188.0,3600.0,5800.0,420.0
+FFM-08,Ostend,Stadtteil Frankfurt,30104,96.9,4200.0,4276.0,3600.0,5500.0,300.0
+FFM-09,Bornheim,Stadtteil Frankfurt,30294,96.6,2700.0,2931.0,1700.0,4100.0,310.0
+FFM-10,Gutleutviertel,Stadtteil Frankfurt,6249,86.0,3900.0,3810.0,1000.0,7000.0,340.0
+FFM-11,Gallus,Stadtteil Frankfurt,41051,95.7,1900.0,2150.0,1400.0,3600.0,340.0
+FFM-12,Bockenheim,Stadtteil Frankfurt,41315,92.3,3200.0,3063.0,1100.0,4600.0,530.0
+FFM-13,Sachsenhausen-Nord,Stadtteil Frankfurt,32199,95.8,4300.0,4077.0,1500.0,6100.0,410.0
+FFM-14,Sachsenhausen-Süd,Stadtteil Frankfurt,29308,93.4,2400.0,2373.0,1200.0,3400.0,310.0
+FFM-15,Flughafen,Stadtteil Frankfurt,5,100.0,520.0,520.0,520.0,520.0,470.0
+FFM-16,Oberrad,Stadtteil Frankfurt,13193,93.2,1500.0,1474.0,990.0,1800.0,720.0
+FFM-17,Niederrad,Stadtteil Frankfurt,27333,88.6,1400.0,1515.0,1000.0,2000.0,410.0
+FFM-18,Schwanheim,Stadtteil Frankfurt,20452,94.6,1050.0,972.0,810.0,1100.0,290.0
+FFM-19,Griesheim,Stadtteil Frankfurt,21217,90.0,850.0,788.0,610.0,940.0,290.0
+FFM-20,Rödelheim,Stadtteil Frankfurt,18880,90.5,1500.0,1392.0,840.0,1900.0,340.0
+FFM-21,Hausen,Stadtteil Frankfurt,7619,90.1,1400.0,1321.0,920.0,2000.0,
+FFM-22,Praunheim,Stadtteil Frankfurt,16459,88.2,1200.0,1166.0,930.0,1400.0,300.0
+FFM-24,Heddernheim,Stadtteil Frankfurt,16894,90.1,1200.0,1210.0,940.0,1400.0,300.0
+FFM-25,Niederursel,Stadtteil Frankfurt,17057,87.8,1200.0,1154.0,970.0,1400.0,310.0
+FFM-26,Ginnheim,Stadtteil Frankfurt,16465,96.7,1500.0,1537.0,1200.0,1900.0,340.0
+FFM-27,Dornbusch,Stadtteil Frankfurt,18834,93.9,1800.0,2027.0,1400.0,2600.0,
+FFM-28,Eschersheim,Stadtteil Frankfurt,14940,93.4,1500.0,1594.0,1200.0,2100.0,290.0
+FFM-29,Eckenheim,Stadtteil Frankfurt,13670,93.6,1500.0,1482.0,1000.0,1800.0,300.0
+FFM-30,Preungesheim,Stadtteil Frankfurt,15880,90.6,1100.0,1203.0,940.0,1500.0,310.0
+FFM-31,Bonames,Stadtteil Frankfurt,6117,96.5,930.0,955.0,810.0,1200.0,340.0
+FFM-32,Berkersheim,Stadtteil Frankfurt,3707,88.5,940.0,968.0,900.0,1000.0,
+FFM-33,Riederwald,Stadtteil Frankfurt,4794,88.7,1500.0,1298.0,940.0,1500.0,300.0
+FFM-34,Seckbach,Stadtteil Frankfurt,9908,81.8,1000.0,1170.0,940.0,1500.0,300.0
+FFM-35,Fechenheim,Stadtteil Frankfurt,15870,92.0,810.0,790.0,710.0,850.0,300.0
+FFM-36,Höchst,Stadtteil Frankfurt,14815,90.2,940.0,965.0,820.0,1100.0,290.0
+FFM-37,Nied,Stadtteil Frankfurt,19006,87.4,810.0,942.0,650.0,1200.0,310.0
+FFM-38,Sindlingen,Stadtteil Frankfurt,8503,94.4,640.0,635.0,550.0,710.0,160.0
+FFM-39,Zeilsheim,Stadtteil Frankfurt,12318,94.1,790.0,769.0,640.0,870.0,250.0
+FFM-40,Unterliederbach,Stadtteil Frankfurt,16865,93.2,810.0,776.0,590.0,860.0,250.0
+FFM-41,Sossenheim,Stadtteil Frankfurt,15880,93.3,780.0,797.0,760.0,940.0,340.0
+FFM-42,Nieder-Erlenbach,Stadtteil Frankfurt,4804,90.6,970.0,996.0,920.0,1200.0,310.0
+FFM-43,Kalbach-Riedberg,Stadtteil Frankfurt,21603,87.6,1100.0,1181.0,970.0,1500.0,360.0
+FFM-44,Harheim,Stadtteil Frankfurt,5206,91.5,1000.0,1004.0,960.0,1100.0,310.0
+FFM-45,Nieder-Eschbach,Stadtteil Frankfurt,11461,90.6,970.0,942.0,810.0,1100.0,340.0
+FFM-46,Bergen-Enkheim,Stadtteil Frankfurt,17766,92.4,1150.0,1212.0,920.0,1500.0,300.0
+FFM-47,Frankfurter Berg,Stadtteil Frankfurt,7694,95.4,870.0,889.0,850.0,900.0,310.0
